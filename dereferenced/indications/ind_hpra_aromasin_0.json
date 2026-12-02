@@ -4,9 +4,35 @@
   "description": "Aromasin is indicated for the adjuvant treatment of postmenopausal women with oestrogen receptor positive invasive early breast cancer (EBC), following 2 - 3 years of initial adjuvant tamoxifen therapy.",
   "contributions": [
     {
+      "id": "ctrb:vanallenlab:2026-12-01:0",
+      "type": "Contribution",
+      "description": "Indication marketing authorisation date set to 2005-09-13 following correspondence with the HPRA and Pfizer. The HPRA referred us to the license holder to identify when this indication was first authorised in Ireland, and Pfizer confirmed that it was approved in 2005 through a Mutual Recognition Procedure (MRP) variation. We were unable to find official documentation of when the MRP variation was completed; however, 2005-09-13 is the completion date reported by Medscape (https://www.medscape.com/viewarticle/513057). National implementation by the Irish Medicines Board (now the HPRA) may have followed shortly after.",
+      "date": "2026-12-01",
+      "contributor": {
+        "id": "agent:user:vanallenlab",
+        "type": "Agent",
+        "agentType": "contributor",
+        "name": "Van Allen lab",
+        "description": "Van Allen lab, Dana-Farber Cancer Institute"
+      }
+    },
+    {
+      "id": "ctrb:vanallenlab:2026-10-26:1",
+      "type": "Contribution",
+      "description": "HPRA approval date set to the 'Date of first authorisation' in section 9 of the HPRA's Summary of Product Characteristics.",
+      "date": "2026-10-26",
+      "contributor": {
+        "id": "agent:user:vanallenlab",
+        "type": "Agent",
+        "agentType": "contributor",
+        "name": "Van Allen lab",
+        "description": "Van Allen lab, Dana-Farber Cancer Institute"
+      }
+    },
+    {
       "id": "ctrb:vanallenlab:2024-11-10:0",
       "type": "Contribution",
-      "description": "Adding HRPA approvals for use to database",
+      "description": "Initial curation of this indication into moalmanac-db.",
       "date": "2024-11-10",
       "contributor": {
         "id": "agent:user:vanallenlab",
@@ -17,9 +43,22 @@
       }
     },
     {
+      "id": "ctrb:hpra:2005-09-13:0",
+      "type": "Contribution",
+      "description": "Indication received marketing authorisation from the Irish Medicines Board (now the HPRA).",
+      "date": "2005-09-13",
+      "contributor": {
+        "id": "agent:org:hpra",
+        "type": "Agent",
+        "agentType": "organization",
+        "name": "Health Products Regulatory Authority",
+        "description": "Regulatory agency that authorises medicines for marketing in Ireland and maintains the national register of authorised medicines."
+      }
+    },
+    {
       "id": "ctrb:hpra:1999-11-12:0",
       "type": "Contribution",
-      "description": "Initial marketing authorisation of Aromasin in Ireland, from 'Date of first authorisation' in section 9 of the HPRA's Summary of Product Characteristics.",
+      "description": "Medicine received initial marketing authorisation from the Irish Medicines Board (now the HPRA).",
       "date": "1999-11-12",
       "contributor": {
         "id": "agent:org:hpra",
@@ -74,12 +113,12 @@
         },
         {
           "name": "first_publication_date",
-          "value": null,
+          "value": "1999-11-12",
           "description": "The publication date for the initial version of this document."
         },
         {
           "name": "publication_date",
-          "value": "2022-06-10",
+          "value": "2025-01-09",
           "description": "The publication date for the document."
         },
         {
@@ -103,8 +142,13 @@
     },
     {
       "name": "statement description",
-      "value": "The Republic of Ireland's Health Products Regulatory Authority (HPRA) has authorized exemestane for the adjuvant treatment of patients who are postmenopausal women with hormone receptor-positive invasive early breast cancer (EBC) who have received 2 to 3 years of initial tamoxifen therapy.",
+      "value": "Ireland's Health Products Regulatory Authority (HPRA) has authorized exemestane for the adjuvant treatment of patients who are postmenopausal women with hormone receptor-positive invasive early breast cancer (EBC) who have received 2 to 3 years of initial tamoxifen therapy.",
       "description": "The description text for all Statements derived from this Indication."
+    },
+    {
+      "name": "requires biomarker",
+      "value": true,
+      "description": "Whether the indication's population is defined by a biomarker. False for non-precision indications curated as analogs for reimbursement, which have no statements."
     }
   ]
 }

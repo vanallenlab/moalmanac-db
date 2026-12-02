@@ -1,12 +1,13 @@
 import json
+import pathlib
 
 
-def json_records(file: str) -> list[dict]:
+def json_records(file: pathlib.Path | str) -> list[dict]:
     """
     Loads and parses a JSON file.
 
     Args:
-        file (str): Path to the JSON file.
+        file (pathlib.Path | str): Path to the JSON file.
 
     Returns:
         list[dict]: Parsed data from the JSON file.
