@@ -13744,6 +13744,7 @@
     "type": "Indication",
     "description": "HYRNUO is a kinase inhibitor indicated for the treatment of adult patients with locally advanced or metastatic non-squamous non-small cell lung cancer (NSCLC) whose tumors have HER2 (ERBB2) tyrosine kinase domain (TKD) activating mutations, as detected by an FDA-approved test, and who have received prior systemic therapy. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR). Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial.",
     "contributions": [
+      "ctrb:fda:2026-09-09:1",
       "ctrb:vanallenlab:2025-12-23:1",
       "ctrb:fda:2025-11-19:0"
     ],
@@ -13751,13 +13752,15 @@
       "doc:fda:hyrnuo",
       "doc:fda:hyrnuo:2025-11-19"
     ],
-    "status": "Accelerated",
+    "status": "Superseded",
     "statement_description": "The U.S. Food and Drug Administration (FDA) granted accelerated approval to sevabertinib for the treatment of adult patients with locally advanced or metastatic non-squamous non-small cell lung cancer (NSCLC) whose tumors have HER2 (ERBB2) tyrosine kinase domain (TKD) activating mutations, as detected by an FDA-approved test, and who have received prior systemic therapy. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR). Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial.",
     "raw_biomarkers": "ERBB2 TKD activating variants",
     "raw_cancer_types": "non-small cell lung cancer",
     "raw_therapeutics": "Hyrnuo (sevabertinib)",
     "requires_biomarker": true,
-    "superseded_by": []
+    "superseded_by": [
+      "ind:fda:hyrnuo:1"
+    ]
   },
   {
     "id": "ind:fda:tevimbra:0",
@@ -20146,6 +20149,26 @@
     "raw_biomarkers": "hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative, ESR1 mutation",
     "raw_cancer_types": "locally advanced or metastatic breast cancer",
     "raw_therapeutics": "Etcamah (camizestrant) in combination with a CDK4/6 inhibitor (abemaciclib, palbociclib, or ribociclib)",
+    "requires_biomarker": true,
+    "superseded_by": []
+  },
+  {
+    "id": "ind:fda:hyrnuo:1",
+    "type": "Indication",
+    "description": "HYRNUO is a kinase inhibitor indicated for the treatment of adult patients with locally advanced or metastatic non-squamous non-small cell lung cancer (NSCLC) whose tumors have HER2 (ERBB2) tyrosine kinase domain (TKD) activating mutations, as detected by an FDA-authorized test. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR). Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial.",
+    "contributions": [
+      "ctrb:vanallenlab:2026-11-06:0",
+      "ctrb:fda:2026-09-09:0"
+    ],
+    "reportedIn": [
+      "doc:fda:hyrnuo",
+      "doc:fda:hyrnuo:2026-09-09"
+    ],
+    "status": "Accelerated",
+    "statement_description": "The U.S. Food and Drug Administration granted accelerated approval to sevabertinib, a kinase inhibitor, for the treatment of adult patients with locally advanced or metastatic non-squamous non-small cell lung cancer (NSCLC) whose tumors have human epidermal growth factor receptor 2 (HER2) (ERBB2) tyrosine kinase domain (TKD) activating variants, as detected by an FDA-authorized test. This indication is approved under accelerated approval based on objective response rate (ORR) and duration of response (DOR). Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial.",
+    "raw_biomarkers": "HER2 (ERBB2) tyrosine kinase domain (TKD) activating mutations",
+    "raw_cancer_types": "non-small cell lung cancer (NSCLC)",
+    "raw_therapeutics": "Hyrnuo (sevabertinib)",
     "requires_biomarker": true,
     "superseded_by": []
   }
