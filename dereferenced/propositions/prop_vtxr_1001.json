@@ -7,20 +7,20 @@
     "description": "Placeholder. Cat-VRS does not yet support sets of categorical variants. See the 'biomarkers' extension for biomarkers associated with this Proposition."
   },
   "conditionQualifier": {
-    "id": "dis:ncit:C9245",
+    "id": "dis:ncit:C203675",
     "conceptType": "Disease",
-    "name": "Invasive Breast Carcinoma",
+    "name": "Esophagogastric Adenocarcinoma",
     "mappings": [
       {
-        "relation": "exactMatch",
+        "relation": "broadMatch",
         "coding": {
-          "id": "coding:oncotree:BRCA",
-          "code": "BRCA",
-          "name": "Invasive Breast Carcinoma",
+          "id": "coding:oncotree:EGC",
+          "code": "EGC",
+          "name": "Esophagogastric Adenocarcinoma",
           "system": "https://oncotree.mskcc.org",
           "systemVersion": "oncotree_2025_10_03",
           "iris": [
-            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=Invasive+Breast+Carcinoma+%28BRCA%29"
+            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=Esophagogastric+Adenocarcinoma+%28EGC%29"
           ]
         }
       }
@@ -33,78 +33,48 @@
       }
     ],
     "primaryCoding": {
-      "id": "coding:ncit:C9245",
-      "code": "C9245",
-      "name": "Invasive Breast Carcinoma",
+      "id": "coding:ncit:C203675",
+      "code": "C203675",
+      "name": "Gastroesophageal Junction Carcinoma",
       "system": "https://evsexplore.semantics.cancer.gov",
       "systemVersion": "26.08e",
       "iris": [
-        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C9245"
+        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C203675"
       ]
     }
   },
   "objectTherapeutic": {
-    "id": "txgrp:201",
+    "id": "txgrp:228",
     "membershipOperator": "AND",
     "therapies": [
       {
-        "id": "tx:ncit:C160603",
+        "id": "tx:ncit:C1181",
         "conceptType": "Therapy",
-        "name": "Camizestrant",
-        "mappings": [],
-        "extensions": [
-          {
-            "name": "therapy_strategy",
-            "value": [
-              "Estrogen receptor inhibition"
-            ],
-            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
-          },
-          {
-            "name": "therapy_type",
-            "value": "Targeted therapy",
-            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
-          }
-        ],
-        "primaryCoding": {
-          "id": "coding:ncit:C160603",
-          "code": "C160603",
-          "name": "Camizestrant",
-          "system": "https://evsexplore.semantics.cancer.gov",
-          "systemVersion": "26.08e",
-          "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C160603"
-          ]
-        }
-      },
-      {
-        "id": "tx:ncit:C95701",
-        "conceptType": "Therapy",
-        "name": "Ribociclib",
+        "name": "Oxaliplatin",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:1873916",
-              "code": "1873916",
-              "name": "ribociclib",
+              "id": "coding:rxcui:32592",
+              "code": "32592",
+              "name": "oxaliplatin",
               "system": "RxNorm",
-              "systemVersion": "02-Mar-2026",
+              "systemVersion": "20250602",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=1873916"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=32592"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:1592911",
-              "code": "1592911",
-              "name": "ribociclib",
+              "id": "coding:omop:1318011",
+              "code": "1318011",
+              "name": "oxaliplatin",
               "system": "OMOP",
-              "systemVersion": "v20260227",
+              "systemVersion": "v20250827",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1592911"
+                "https://athena.ohdsi.org/search-terms/terms/1318011"
               ]
             }
           }
@@ -113,7 +83,64 @@
           {
             "name": "therapy_strategy",
             "value": [
-              "CDK4/6 inhibition"
+              "Platinum-based chemotherapy"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C1181",
+          "code": "C1181",
+          "name": "Oxaliplatin",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1181"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C1647",
+        "conceptType": "Therapy",
+        "name": "Trastuzumab",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:224905",
+              "code": "224905",
+              "name": "trastuzumab",
+              "system": "RxNorm",
+              "systemVersion": "20250602",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=224905"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1387104",
+              "code": "1387104",
+              "name": "trastuzumab",
+              "system": "OMOP",
+              "systemVersion": "v20250827",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1387104"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "HER2 inhibition"
             ],
             "description": "Associated therapeutic strategy or mechanism of action of the therapy."
           },
@@ -124,13 +151,70 @@
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C95701",
-          "code": "C95701",
-          "name": "Ribociclib",
+          "id": "coding:ncit:C1647",
+          "code": "C1647",
+          "name": "Trastuzumab",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C95701"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1647"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C505",
+        "conceptType": "Therapy",
+        "name": "Fluorouracil",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:4492",
+              "code": "4492",
+              "name": "fluorouracil",
+              "system": "RxNorm",
+              "systemVersion": "20250602",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=4492"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:955632",
+              "code": "955632",
+              "name": "fluorouracil",
+              "system": "OMOP",
+              "systemVersion": "v20250827",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/955632"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "Thymidylate synthase inhibition"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C505",
+          "code": "C505",
+          "name": "Fluorouracil",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C505"
           ]
         }
       }
@@ -141,44 +225,12 @@
       "name": "biomarkers",
       "value": [
         {
-          "id": "bmkr.criterion:1",
+          "id": "bmkr.criterion:20",
           "present": true,
           "subject": {
-            "id": "bmkr:1",
+            "id": "bmkr:20",
             "type": "CategoricalVariant",
-            "name": "ER positive",
-            "constraints": [],
-            "extensions": [
-              {
-                "name": "biomarker_type",
-                "value": "Protein expression"
-              },
-              {
-                "name": "marker",
-                "value": "Estrogen receptor (ER)"
-              },
-              {
-                "name": "unit",
-                "value": "status"
-              },
-              {
-                "name": "equality",
-                "value": "="
-              },
-              {
-                "name": "value",
-                "value": "Positive"
-              }
-            ]
-          }
-        },
-        {
-          "id": "bmkr.criterion:2",
-          "present": true,
-          "subject": {
-            "id": "bmkr:2",
-            "type": "CategoricalVariant",
-            "name": "HER2-negative",
+            "name": "HER2-positive",
             "constraints": [],
             "extensions": [
               {
@@ -199,210 +251,7 @@
               },
               {
                 "name": "value",
-                "value": "Negative"
-              }
-            ]
-          }
-        },
-        {
-          "id": "bmkr.criterion:3",
-          "present": true,
-          "subject": {
-            "id": "bmkr:3",
-            "type": "CategoricalVariant",
-            "name": "PR positive",
-            "constraints": [],
-            "extensions": [
-              {
-                "name": "biomarker_type",
-                "value": "Protein expression"
-              },
-              {
-                "name": "marker",
-                "value": "Progesterone receptor (PR)"
-              },
-              {
-                "name": "unit",
-                "value": "status"
-              },
-              {
-                "name": "equality",
-                "value": "="
-              },
-              {
-                "name": "value",
                 "value": "Positive"
-              }
-            ]
-          }
-        },
-        {
-          "id": "bmkr.criterion:58",
-          "present": true,
-          "subject": {
-            "id": "bmkr:58",
-            "type": "CategoricalVariant",
-            "name": "ESR1 activating variants",
-            "constraints": [
-              {
-                "type": "DefiningLocationConstraint",
-                "location": {
-                  "id": "ga4gh:SL.thGX8CTtcNkncOw3rgSDk0uL1txXvlWk",
-                  "type": "SequenceLocation",
-                  "name": null,
-                  "aliases": [],
-                  "description": "Sequence spanning the length of refseq:NP_000116.2, the protein product of the MANE Select coding transcript for ESR1 (refseq:NM_000125.4).",
-                  "digest": "thGX8CTtcNkncOw3rgSDk0uL1txXvlWk",
-                  "sequenceReference": {
-                    "id": "ga4gh:SQ.Dcv_jfZMRcmxme6pot93DNwG0ypAfGol",
-                    "type": "SequenceReference",
-                    "name": "NP_000116.2",
-                    "aliases": [
-                      "ensembl:ENSP00000206249.3",
-                      "ga4gh:SQ.Dcv_jfZMRcmxme6pot93DNwG0ypAfGol",
-                      "refseq:NP_000116.2"
-                    ],
-                    "description": "The protein product of the MANE Select coding transcript for ESR1 (refseq:NM_000125.4), corresponding to the Refseq protein accession NP_000116.2.",
-                    "moleculeType": "protein",
-                    "refgetAccession": "SQ.Dcv_jfZMRcmxme6pot93DNwG0ypAfGol",
-                    "residueAlphabet": "aa"
-                  },
-                  "start": 0,
-                  "end": 595,
-                  "sequence": null
-                },
-                "relations": [],
-                "matchCharacteristic": {
-                  "primaryCoding": {
-                    "code": "is_within",
-                    "system": "ga4gh-gks-term:location-match"
-                  }
-                }
-              },
-              {
-                "type": "FeatureContextConstraint",
-                "featureContext": {
-                  "id": "gene:hgnc:3467",
-                  "conceptType": "Gene",
-                  "name": "ESR1",
-                  "primaryCoding": {
-                    "id": "coding:hgnc:3467",
-                    "code": "HGNC:3467",
-                    "system": "https://genenames.org",
-                    "iris": [
-                      "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3467"
-                    ]
-                  },
-                  "mappings": [
-                    {
-                      "relation": "exactMatch",
-                      "coding": {
-                        "id": "coding:ensembl:ensg00000091831",
-                        "code": "ENSG00000091831",
-                        "system": "https://www.ensembl.org",
-                        "iris": [
-                          "https://www.ensembl.org/id/ENSG00000091831"
-                        ]
-                      }
-                    },
-                    {
-                      "relation": "exactMatch",
-                      "coding": {
-                        "id": "coding:ncbi:2099",
-                        "code": "2099",
-                        "system": "https://www.ncbi.nlm.nih.gov/gene",
-                        "iris": [
-                          "https://www.ncbi.nlm.nih.gov/gene/2099"
-                        ]
-                      }
-                    },
-                    {
-                      "relation": "relatedMatch",
-                      "coding": {
-                        "id": "coding:refseq:NM_000125.4",
-                        "code": "NM_000125.4",
-                        "system": "https://www.ncbi.nlm.nih.gov/nuccore",
-                        "iris": [
-                          "https://www.ncbi.nlm.nih.gov/nuccore/NM_000125.4"
-                        ]
-                      }
-                    }
-                  ]
-                }
-              },
-              {
-                "type": "FunctionConstraint",
-                "functionConsequence": {
-                  "id": "func:so:0002053",
-                  "name": "Gain-of-function",
-                  "primaryCoding": {
-                    "id": "coding:so:0002053",
-                    "name": "gain_of_function_variant",
-                    "system": "https://www.ebi.ac.uk/ols4/ontologies/so",
-                    "code": "SO:0002053",
-                    "iris": [
-                      "https://www.ebi.ac.uk/ols4/ontologies/so/classes/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FSO_0002053"
-                    ]
-                  }
-                }
-              }
-            ],
-            "extensions": [
-              {
-                "name": "biomarker_type",
-                "value": "Somatic variant"
-              },
-              {
-                "name": "chromosome",
-                "value": "6"
-              },
-              {
-                "name": "start_position",
-                "value": null
-              },
-              {
-                "name": "end_position",
-                "value": null
-              },
-              {
-                "name": "reference_allele",
-                "value": null
-              },
-              {
-                "name": "alternate_allele",
-                "value": null
-              },
-              {
-                "name": "cdna_change",
-                "value": null
-              },
-              {
-                "name": "protein_change",
-                "value": null
-              },
-              {
-                "name": "variant_annotation",
-                "value": null
-              },
-              {
-                "name": "exon",
-                "value": null
-              },
-              {
-                "name": "rsid",
-                "value": null
-              },
-              {
-                "name": "hgvsg",
-                "value": null
-              },
-              {
-                "name": "hgvsc",
-                "value": null
-              },
-              {
-                "name": "requires_oncogenic",
-                "value": true
               }
             ]
           }
