@@ -7,20 +7,33 @@
     "description": "Placeholder. Cat-VRS does not yet support sets of categorical variants. See the 'biomarkers' extension for biomarkers associated with this Proposition."
   },
   "conditionQualifier": {
-    "id": "dis:ncit:C4025",
+    "id": "dis:ncit:C3167",
     "conceptType": "Disease",
-    "name": "Esophageal Adenocarcinoma",
+    "name": "Acute Lymphoblastic Leukemia",
     "mappings": [
       {
-        "relation": "exactMatch",
+        "relation": "narrowMatch",
         "coding": {
-          "id": "coding:oncotree:ESCA",
-          "code": "ESCA",
-          "name": "Esophageal Adenocarcinoma",
+          "id": "coding:oncotree:BLL",
+          "code": "BLL",
+          "name": "B-Lymphoblastic Leukemia/Lymphoma",
           "system": "https://oncotree.mskcc.org",
           "systemVersion": "oncotree_2025_10_03",
           "iris": [
-            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=Esophageal+Adenocarcinoma+%28ESCA%29"
+            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=B-Lymphoblastic+Leukemia%2FLymphoma+%28BLL%29"
+          ]
+        }
+      },
+      {
+        "relation": "narrowMatch",
+        "coding": {
+          "id": "coding:oncotree:TLL",
+          "code": "TLL",
+          "name": "T-Lymphoblastic Leukemia/Lymphoma",
+          "system": "https://oncotree.mskcc.org",
+          "systemVersion": "oncotree_2025_10_03",
+          "iris": [
+            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=T-Lymphoblastic+Leukemia%2FLymphoma+%28TLL%29"
           ]
         }
       }
@@ -28,53 +41,53 @@
     "extensions": [
       {
         "name": "solid_tumor",
-        "value": true,
+        "value": false,
         "description": "Boolean value for if this tumor type is categorized as a solid tumor."
       }
     ],
     "primaryCoding": {
-      "id": "coding:ncit:C4025",
-      "code": "C4025",
-      "name": "Esophageal Adenocarcinoma",
+      "id": "coding:ncit:C3167",
+      "code": "C3167",
+      "name": "Acute Lymphoblastic Leukemia",
       "system": "https://evsexplore.semantics.cancer.gov",
       "systemVersion": "26.08e",
       "iris": [
-        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C4025"
+        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C3167"
       ]
     }
   },
   "objectTherapeutic": {
-    "id": "txgrp:228",
+    "id": "txgrp:231",
     "membershipOperator": "AND",
     "therapies": [
       {
-        "id": "tx:ncit:C130010",
+        "id": "tx:ncit:C195",
         "conceptType": "Therapy",
-        "name": "Zanidatamab",
+        "name": "Mercaptopurine",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:2698198",
-              "code": "2698198",
-              "name": "zanidatamab",
+              "id": "coding:rxcui:103",
+              "code": "103",
+              "name": "mercaptopurine",
               "system": "RxNorm",
               "systemVersion": "02-Mar-2026",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2698198"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=103"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:1464766",
-              "code": "1464766",
-              "name": "zanidatamab",
+              "id": "coding:omop:1436650",
+              "code": "1436650",
+              "name": "mercaptopurine",
               "system": "OMOP",
               "systemVersion": "v20260227",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1464766"
+                "https://athena.ohdsi.org/search-terms/terms/1436650"
               ]
             }
           }
@@ -83,7 +96,180 @@
           {
             "name": "therapy_strategy",
             "value": [
-              "HER2 inhibition"
+              "Antimetabolite"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C195",
+          "code": "C195",
+          "name": "Mercaptopurine",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C195"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C405",
+        "conceptType": "Therapy",
+        "name": "Cyclophosphamide",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:3002",
+              "code": "3002",
+              "name": "cyclophosphamide",
+              "system": "RxNorm",
+              "systemVersion": "02-Mar-2026",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=3002"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1310317",
+              "code": "1310317",
+              "name": "cyclophosphamide",
+              "system": "OMOP",
+              "systemVersion": "v20260227",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1310317"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "Alkylating chemotherapy"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C405",
+          "code": "C405",
+          "name": "Cyclophosphamide",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C405"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C408",
+        "conceptType": "Therapy",
+        "name": "Cytarabine",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:3041",
+              "code": "3041",
+              "name": "cytarabine",
+              "system": "RxNorm",
+              "systemVersion": "02-Mar-2026",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=3041"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1311078",
+              "code": "1311078",
+              "name": "cytarabine",
+              "system": "OMOP",
+              "systemVersion": "v20260227",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1311078"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "DNA Polymerase inhibition"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C408",
+          "code": "C408",
+          "name": "Cytarabine",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C408"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C62035",
+        "conceptType": "Therapy",
+        "name": "Imatinib",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:282388",
+              "code": "282388",
+              "name": "imatinib",
+              "system": "RxNorm",
+              "systemVersion": "20250602",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=282388"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1304107",
+              "code": "1304107",
+              "name": "imatinib",
+              "system": "OMOP",
+              "systemVersion": "v20250827",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1304107"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "Bcr-Abl inhibition",
+              "c-Kit inhibition",
+              "PDGF-R inhibition"
             ],
             "description": "Associated therapeutic strategy or mechanism of action of the therapy."
           },
@@ -94,44 +280,44 @@
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C130010",
-          "code": "C130010",
-          "name": "Zanidatamab",
+          "id": "coding:ncit:C62035",
+          "code": "C62035",
+          "name": "Imatinib",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C130010"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C62035"
           ]
         }
       },
       {
-        "id": "tx:ncit:C505",
+        "id": "tx:ncit:C642",
         "conceptType": "Therapy",
-        "name": "Fluorouracil",
+        "name": "Methotrexate",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:4492",
-              "code": "4492",
-              "name": "fluorouracil",
+              "id": "coding:rxcui:6851",
+              "code": "6851",
+              "name": "methotrexate",
               "system": "RxNorm",
-              "systemVersion": "20250602",
+              "systemVersion": "02-Mar-2026",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=4492"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=6851"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:955632",
-              "code": "955632",
-              "name": "fluorouracil",
+              "id": "coding:omop:1305058",
+              "code": "1305058",
+              "name": "methotrexate",
               "system": "OMOP",
-              "systemVersion": "v20250827",
+              "systemVersion": "v20260227",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/955632"
+                "https://athena.ohdsi.org/search-terms/terms/1305058"
               ]
             }
           }
@@ -140,7 +326,7 @@
           {
             "name": "therapy_strategy",
             "value": [
-              "Thymidylate synthase inhibition"
+              "Antifolate"
             ],
             "description": "Associated therapeutic strategy or mechanism of action of the therapy."
           },
@@ -151,70 +337,13 @@
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C505",
-          "code": "C505",
-          "name": "Fluorouracil",
+          "id": "coding:ncit:C642",
+          "code": "C642",
+          "name": "Methotrexate",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C505"
-          ]
-        }
-      },
-      {
-        "id": "tx:ncit:C376",
-        "conceptType": "Therapy",
-        "name": "Cisplatin",
-        "mappings": [
-          {
-            "relation": "relatedMatch",
-            "coding": {
-              "id": "coding:rxcui:2555",
-              "code": "2555",
-              "name": "cisplatin",
-              "system": "RxNorm",
-              "systemVersion": "20250602",
-              "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2555"
-              ]
-            }
-          },
-          {
-            "relation": "relatedMatch",
-            "coding": {
-              "id": "coding:omop:1397599",
-              "code": "1397599",
-              "name": "cisplatin",
-              "system": "OMOP",
-              "systemVersion": "v20250827",
-              "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1397599"
-              ]
-            }
-          }
-        ],
-        "extensions": [
-          {
-            "name": "therapy_strategy",
-            "value": [
-              "Platinum-based chemotherapy"
-            ],
-            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
-          },
-          {
-            "name": "therapy_type",
-            "value": "Chemotherapy",
-            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
-          }
-        ],
-        "primaryCoding": {
-          "id": "coding:ncit:C376",
-          "code": "C376",
-          "name": "Cisplatin",
-          "system": "https://evsexplore.semantics.cancer.gov",
-          "systemVersion": "26.08e",
-          "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C376"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C642"
           ]
         }
       }
@@ -225,33 +354,120 @@
       "name": "biomarkers",
       "value": [
         {
-          "id": "bmkr.criterion:20",
+          "id": "bmkr.criterion:12",
           "present": true,
           "subject": {
-            "id": "bmkr:20",
+            "id": "bmkr:12",
             "type": "CategoricalVariant",
-            "name": "HER2-positive",
-            "constraints": [],
+            "name": "BCR::ABL1",
+            "constraints": [
+              {
+                "type": "AdjacencyConstraint",
+                "orderKnown": true,
+                "adjoinedElements": [
+                  {
+                    "id": "gene:hgnc:1014",
+                    "conceptType": "Gene",
+                    "name": "BCR",
+                    "primaryCoding": {
+                      "id": "coding:hgnc:1014",
+                      "code": "HGNC:1014",
+                      "system": "https://genenames.org",
+                      "iris": [
+                        "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1014"
+                      ]
+                    },
+                    "mappings": [
+                      {
+                        "relation": "exactMatch",
+                        "coding": {
+                          "id": "coding:ensembl:ensg00000186716",
+                          "code": "ENSG00000186716",
+                          "system": "https://www.ensembl.org",
+                          "iris": [
+                            "https://www.ensembl.org/id/ENSG00000186716"
+                          ]
+                        }
+                      },
+                      {
+                        "relation": "exactMatch",
+                        "coding": {
+                          "id": "coding:ncbi:613",
+                          "code": "613",
+                          "system": "https://www.ncbi.nlm.nih.gov/gene",
+                          "iris": [
+                            "https://www.ncbi.nlm.nih.gov/gene/613"
+                          ]
+                        }
+                      },
+                      {
+                        "relation": "relatedMatch",
+                        "coding": {
+                          "id": "coding:refseq:NM_004327.4",
+                          "code": "NM_004327.4",
+                          "system": "https://www.ncbi.nlm.nih.gov/nuccore",
+                          "iris": [
+                            "https://www.ncbi.nlm.nih.gov/nuccore/NM_004327.4"
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gene:hgnc:76",
+                    "conceptType": "Gene",
+                    "name": "ABL1",
+                    "primaryCoding": {
+                      "id": "coding:hgnc:76",
+                      "code": "HGNC:76",
+                      "system": "https://genenames.org",
+                      "iris": [
+                        "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:76"
+                      ]
+                    },
+                    "mappings": [
+                      {
+                        "relation": "exactMatch",
+                        "coding": {
+                          "id": "coding:ensembl:ensg00000097007",
+                          "code": "ENSG00000097007",
+                          "system": "https://www.ensembl.org",
+                          "iris": [
+                            "https://www.ensembl.org/id/ENSG00000097007"
+                          ]
+                        }
+                      },
+                      {
+                        "relation": "exactMatch",
+                        "coding": {
+                          "id": "coding:ncbi:25",
+                          "code": "25",
+                          "system": "https://www.ncbi.nlm.nih.gov/gene",
+                          "iris": [
+                            "https://www.ncbi.nlm.nih.gov/gene/25"
+                          ]
+                        }
+                      },
+                      {
+                        "relation": "relatedMatch",
+                        "coding": {
+                          "id": "coding:refseq:NM_005157.6",
+                          "code": "NM_005157.6",
+                          "system": "https://www.ncbi.nlm.nih.gov/nuccore",
+                          "iris": [
+                            "https://www.ncbi.nlm.nih.gov/nuccore/NM_005157.6"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "extensions": [
               {
                 "name": "biomarker_type",
-                "value": "Protein expression"
-              },
-              {
-                "name": "marker",
-                "value": "Human epidermal growth factor receptor 2 (HER2)"
-              },
-              {
-                "name": "unit",
-                "value": "status"
-              },
-              {
-                "name": "equality",
-                "value": "="
-              },
-              {
-                "name": "value",
-                "value": "Positive"
+                "value": "Gene fusion"
               }
             ]
           }

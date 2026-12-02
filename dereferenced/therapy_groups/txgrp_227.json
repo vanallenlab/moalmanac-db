@@ -3,33 +3,33 @@
   "membershipOperator": "AND",
   "therapies": [
     {
-      "id": "tx:ncit:C130010",
+      "id": "tx:ncit:C1702",
       "conceptType": "Therapy",
-      "name": "Zanidatamab",
+      "name": "Rituximab",
       "mappings": [
         {
           "relation": "relatedMatch",
           "coding": {
-            "id": "coding:rxcui:2698198",
-            "code": "2698198",
-            "name": "zanidatamab",
+            "id": "coding:rxcui:121191",
+            "code": "121191",
+            "name": "rituximab",
             "system": "RxNorm",
             "systemVersion": "02-Mar-2026",
             "iris": [
-              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2698198"
+              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=121191"
             ]
           }
         },
         {
           "relation": "relatedMatch",
           "coding": {
-            "id": "coding:omop:1464766",
-            "code": "1464766",
-            "name": "zanidatamab",
+            "id": "coding:omop:1314273",
+            "code": "1314273",
+            "name": "rituximab",
             "system": "OMOP",
             "systemVersion": "v20260227",
             "iris": [
-              "https://athena.ohdsi.org/search-terms/terms/1464766"
+              "https://athena.ohdsi.org/search-terms/terms/1314273"
             ]
           }
         }
@@ -38,112 +38,55 @@
         {
           "name": "therapy_strategy",
           "value": [
-            "HER2 inhibition"
+            "CD20 inhibition"
           ],
           "description": "Associated therapeutic strategy or mechanism of action of the therapy."
         },
         {
           "name": "therapy_type",
-          "value": "Targeted therapy",
+          "value": "Immunotherapy",
           "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
         }
       ],
       "primaryCoding": {
-        "id": "coding:ncit:C130010",
-        "code": "C130010",
-        "name": "Zanidatamab",
+        "id": "coding:ncit:C1702",
+        "code": "C1702",
+        "name": "Rituximab",
         "system": "https://evsexplore.semantics.cancer.gov",
         "systemVersion": "26.08e",
         "iris": [
-          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C130010"
+          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1702"
         ]
       }
     },
     {
-      "id": "tx:ncit:C1794",
+      "id": "tx:ncit:C376",
       "conceptType": "Therapy",
-      "name": "Capecitabine",
+      "name": "Cisplatin",
       "mappings": [
         {
           "relation": "relatedMatch",
           "coding": {
-            "id": "coding:rxcui:194000",
-            "code": "194000",
-            "name": "capecitabine",
+            "id": "coding:rxcui:2555",
+            "code": "2555",
+            "name": "cisplatin",
             "system": "RxNorm",
             "systemVersion": "20250602",
             "iris": [
-              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=194000"
+              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2555"
             ]
           }
         },
         {
           "relation": "relatedMatch",
           "coding": {
-            "id": "coding:omop:1337620",
-            "code": "1337620",
-            "name": "capecitabine",
+            "id": "coding:omop:1397599",
+            "code": "1397599",
+            "name": "cisplatin",
             "system": "OMOP",
             "systemVersion": "v20250827",
             "iris": [
-              "https://athena.ohdsi.org/search-terms/terms/1337620"
-            ]
-          }
-        }
-      ],
-      "extensions": [
-        {
-          "name": "therapy_strategy",
-          "value": [
-            "Thymidylate synthase inhibition"
-          ],
-          "description": "Associated therapeutic strategy or mechanism of action of the therapy."
-        },
-        {
-          "name": "therapy_type",
-          "value": "Chemotherapy",
-          "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
-        }
-      ],
-      "primaryCoding": {
-        "id": "coding:ncit:C1794",
-        "code": "C1794",
-        "name": "Capecitabine",
-        "system": "https://evsexplore.semantics.cancer.gov",
-        "systemVersion": "26.08e",
-        "iris": [
-          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1794"
-        ]
-      }
-    },
-    {
-      "id": "tx:ncit:C1181",
-      "conceptType": "Therapy",
-      "name": "Oxaliplatin",
-      "mappings": [
-        {
-          "relation": "relatedMatch",
-          "coding": {
-            "id": "coding:rxcui:32592",
-            "code": "32592",
-            "name": "oxaliplatin",
-            "system": "RxNorm",
-            "systemVersion": "20250602",
-            "iris": [
-              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=32592"
-            ]
-          }
-        },
-        {
-          "relation": "relatedMatch",
-          "coding": {
-            "id": "coding:omop:1318011",
-            "code": "1318011",
-            "name": "oxaliplatin",
-            "system": "OMOP",
-            "systemVersion": "v20250827",
-            "iris": [
-              "https://athena.ohdsi.org/search-terms/terms/1318011"
+              "https://athena.ohdsi.org/search-terms/terms/1397599"
             ]
           }
         }
@@ -163,13 +106,127 @@
         }
       ],
       "primaryCoding": {
-        "id": "coding:ncit:C1181",
-        "code": "C1181",
-        "name": "Oxaliplatin",
+        "id": "coding:ncit:C376",
+        "code": "C376",
+        "name": "Cisplatin",
         "system": "https://evsexplore.semantics.cancer.gov",
         "systemVersion": "26.08e",
         "iris": [
-          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1181"
+          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C376"
+        ]
+      }
+    },
+    {
+      "id": "tx:ncit:C422",
+      "conceptType": "Therapy",
+      "name": "Dexamethasone",
+      "mappings": [
+        {
+          "relation": "relatedMatch",
+          "coding": {
+            "id": "coding:rxcui:3264",
+            "code": "3264",
+            "name": "dexamethasone",
+            "system": "RxNorm",
+            "systemVersion": "02-Mar-2026",
+            "iris": [
+              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=3264"
+            ]
+          }
+        },
+        {
+          "relation": "relatedMatch",
+          "coding": {
+            "id": "coding:omop:1518254",
+            "code": "1518254",
+            "name": "dexamethasone",
+            "system": "OMOP",
+            "systemVersion": "v20260227",
+            "iris": [
+              "https://athena.ohdsi.org/search-terms/terms/1518254"
+            ]
+          }
+        }
+      ],
+      "extensions": [
+        {
+          "name": "therapy_strategy",
+          "value": [
+            "Corticosteroid"
+          ],
+          "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+        },
+        {
+          "name": "therapy_type",
+          "value": "Chemotherapy",
+          "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+        }
+      ],
+      "primaryCoding": {
+        "id": "coding:ncit:C422",
+        "code": "C422",
+        "name": "Dexamethasone",
+        "system": "https://evsexplore.semantics.cancer.gov",
+        "systemVersion": "26.08e",
+        "iris": [
+          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C422"
+        ]
+      }
+    },
+    {
+      "id": "tx:ncit:C66876",
+      "conceptType": "Therapy",
+      "name": "Gemcitabine",
+      "mappings": [
+        {
+          "relation": "relatedMatch",
+          "coding": {
+            "id": "coding:rxcui:12574",
+            "code": "12574",
+            "name": "gemcitabine",
+            "system": "RxNorm",
+            "systemVersion": "02-Mar-2026",
+            "iris": [
+              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=12574"
+            ]
+          }
+        },
+        {
+          "relation": "relatedMatch",
+          "coding": {
+            "id": "coding:omop:1314924",
+            "code": "1314924",
+            "name": "gemcitabine",
+            "system": "OMOP",
+            "systemVersion": "v20260227",
+            "iris": [
+              "https://athena.ohdsi.org/search-terms/terms/1314924"
+            ]
+          }
+        }
+      ],
+      "extensions": [
+        {
+          "name": "therapy_strategy",
+          "value": [
+            "Antimetabolite"
+          ],
+          "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+        },
+        {
+          "name": "therapy_type",
+          "value": "Chemotherapy",
+          "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+        }
+      ],
+      "primaryCoding": {
+        "id": "coding:ncit:C66876",
+        "code": "C66876",
+        "name": "Gemcitabine",
+        "system": "https://evsexplore.semantics.cancer.gov",
+        "systemVersion": "26.08e",
+        "iris": [
+          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C66876"
         ]
       }
     }

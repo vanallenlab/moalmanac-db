@@ -3,33 +3,90 @@
   "membershipOperator": "AND",
   "therapies": [
     {
-      "id": "tx:ncit:C130010",
+      "id": "tx:ncit:C1181",
       "conceptType": "Therapy",
-      "name": "Zanidatamab",
+      "name": "Oxaliplatin",
       "mappings": [
         {
           "relation": "relatedMatch",
           "coding": {
-            "id": "coding:rxcui:2698198",
-            "code": "2698198",
-            "name": "zanidatamab",
+            "id": "coding:rxcui:32592",
+            "code": "32592",
+            "name": "oxaliplatin",
             "system": "RxNorm",
-            "systemVersion": "02-Mar-2026",
+            "systemVersion": "20250602",
             "iris": [
-              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2698198"
+              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=32592"
             ]
           }
         },
         {
           "relation": "relatedMatch",
           "coding": {
-            "id": "coding:omop:1464766",
-            "code": "1464766",
-            "name": "zanidatamab",
+            "id": "coding:omop:1318011",
+            "code": "1318011",
+            "name": "oxaliplatin",
             "system": "OMOP",
-            "systemVersion": "v20260227",
+            "systemVersion": "v20250827",
             "iris": [
-              "https://athena.ohdsi.org/search-terms/terms/1464766"
+              "https://athena.ohdsi.org/search-terms/terms/1318011"
+            ]
+          }
+        }
+      ],
+      "extensions": [
+        {
+          "name": "therapy_strategy",
+          "value": [
+            "Platinum-based chemotherapy"
+          ],
+          "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+        },
+        {
+          "name": "therapy_type",
+          "value": "Chemotherapy",
+          "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+        }
+      ],
+      "primaryCoding": {
+        "id": "coding:ncit:C1181",
+        "code": "C1181",
+        "name": "Oxaliplatin",
+        "system": "https://evsexplore.semantics.cancer.gov",
+        "systemVersion": "26.08e",
+        "iris": [
+          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1181"
+        ]
+      }
+    },
+    {
+      "id": "tx:ncit:C1647",
+      "conceptType": "Therapy",
+      "name": "Trastuzumab",
+      "mappings": [
+        {
+          "relation": "relatedMatch",
+          "coding": {
+            "id": "coding:rxcui:224905",
+            "code": "224905",
+            "name": "trastuzumab",
+            "system": "RxNorm",
+            "systemVersion": "20250602",
+            "iris": [
+              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=224905"
+            ]
+          }
+        },
+        {
+          "relation": "relatedMatch",
+          "coding": {
+            "id": "coding:omop:1387104",
+            "code": "1387104",
+            "name": "trastuzumab",
+            "system": "OMOP",
+            "systemVersion": "v20250827",
+            "iris": [
+              "https://athena.ohdsi.org/search-terms/terms/1387104"
             ]
           }
         }
@@ -49,13 +106,13 @@
         }
       ],
       "primaryCoding": {
-        "id": "coding:ncit:C130010",
-        "code": "C130010",
-        "name": "Zanidatamab",
+        "id": "coding:ncit:C1647",
+        "code": "C1647",
+        "name": "Trastuzumab",
         "system": "https://evsexplore.semantics.cancer.gov",
         "systemVersion": "26.08e",
         "iris": [
-          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C130010"
+          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1647"
         ]
       }
     },
@@ -113,63 +170,6 @@
         "systemVersion": "26.08e",
         "iris": [
           "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C505"
-        ]
-      }
-    },
-    {
-      "id": "tx:ncit:C376",
-      "conceptType": "Therapy",
-      "name": "Cisplatin",
-      "mappings": [
-        {
-          "relation": "relatedMatch",
-          "coding": {
-            "id": "coding:rxcui:2555",
-            "code": "2555",
-            "name": "cisplatin",
-            "system": "RxNorm",
-            "systemVersion": "20250602",
-            "iris": [
-              "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2555"
-            ]
-          }
-        },
-        {
-          "relation": "relatedMatch",
-          "coding": {
-            "id": "coding:omop:1397599",
-            "code": "1397599",
-            "name": "cisplatin",
-            "system": "OMOP",
-            "systemVersion": "v20250827",
-            "iris": [
-              "https://athena.ohdsi.org/search-terms/terms/1397599"
-            ]
-          }
-        }
-      ],
-      "extensions": [
-        {
-          "name": "therapy_strategy",
-          "value": [
-            "Platinum-based chemotherapy"
-          ],
-          "description": "Associated therapeutic strategy or mechanism of action of the therapy."
-        },
-        {
-          "name": "therapy_type",
-          "value": "Chemotherapy",
-          "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
-        }
-      ],
-      "primaryCoding": {
-        "id": "coding:ncit:C376",
-        "code": "C376",
-        "name": "Cisplatin",
-        "system": "https://evsexplore.semantics.cancer.gov",
-        "systemVersion": "26.08e",
-        "iris": [
-          "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C376"
         ]
       }
     }

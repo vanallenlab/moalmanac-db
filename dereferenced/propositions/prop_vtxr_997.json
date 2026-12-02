@@ -7,20 +7,20 @@
     "description": "Placeholder. Cat-VRS does not yet support sets of categorical variants. See the 'biomarkers' extension for biomarkers associated with this Proposition."
   },
   "conditionQualifier": {
-    "id": "dis:ncit:C9296",
+    "id": "dis:ncit:C3211",
     "conceptType": "Disease",
-    "name": "Adenocarcinoma of the Gastroesophageal Junction",
+    "name": "Non-Hodgkin Lymphoma",
     "mappings": [
       {
         "relation": "exactMatch",
         "coding": {
-          "id": "coding:oncotree:GEJ",
-          "code": "GEJ",
-          "name": "Adenocarcinoma of the Gastroesophageal Junction",
+          "id": "coding:oncotree:NHL",
+          "code": "NHL",
+          "name": "Non-Hodgkin Lymphoma",
           "system": "https://oncotree.mskcc.org",
           "systemVersion": "oncotree_2025_10_03",
           "iris": [
-            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=Adenocarcinoma+of+the+Gastroesophageal+Junction+%28GEJ%29"
+            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=Non-Hodgkin+Lymphoma+%28NHL%29"
           ]
         }
       }
@@ -28,18 +28,18 @@
     "extensions": [
       {
         "name": "solid_tumor",
-        "value": true,
+        "value": false,
         "description": "Boolean value for if this tumor type is categorized as a solid tumor."
       }
     ],
     "primaryCoding": {
-      "id": "coding:ncit:C9296",
-      "code": "C9296",
-      "name": "Gastroesophageal Junction Adenocarcinoma",
+      "id": "coding:ncit:C3211",
+      "code": "C3211",
+      "name": "Non-Hodgkin Lymphoma",
       "system": "https://evsexplore.semantics.cancer.gov",
       "systemVersion": "26.08e",
       "iris": [
-        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C9296"
+        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C3211"
       ]
     }
   },
@@ -48,33 +48,33 @@
     "membershipOperator": "AND",
     "therapies": [
       {
-        "id": "tx:ncit:C130010",
+        "id": "tx:ncit:C1702",
         "conceptType": "Therapy",
-        "name": "Zanidatamab",
+        "name": "Rituximab",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:2698198",
-              "code": "2698198",
-              "name": "zanidatamab",
+              "id": "coding:rxcui:121191",
+              "code": "121191",
+              "name": "rituximab",
               "system": "RxNorm",
               "systemVersion": "02-Mar-2026",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2698198"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=121191"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:1464766",
-              "code": "1464766",
-              "name": "zanidatamab",
+              "id": "coding:omop:1314273",
+              "code": "1314273",
+              "name": "rituximab",
               "system": "OMOP",
               "systemVersion": "v20260227",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1464766"
+                "https://athena.ohdsi.org/search-terms/terms/1314273"
               ]
             }
           }
@@ -83,64 +83,7 @@
           {
             "name": "therapy_strategy",
             "value": [
-              "HER2 inhibition"
-            ],
-            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
-          },
-          {
-            "name": "therapy_type",
-            "value": "Targeted therapy",
-            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
-          }
-        ],
-        "primaryCoding": {
-          "id": "coding:ncit:C130010",
-          "code": "C130010",
-          "name": "Zanidatamab",
-          "system": "https://evsexplore.semantics.cancer.gov",
-          "systemVersion": "26.08e",
-          "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C130010"
-          ]
-        }
-      },
-      {
-        "id": "tx:ncit:C121775",
-        "conceptType": "Therapy",
-        "name": "Tislelizumab",
-        "mappings": [
-          {
-            "relation": "relatedMatch",
-            "coding": {
-              "id": "coding:rxcui:2677426",
-              "code": "2677426",
-              "name": "tislelizumab",
-              "system": "RxNorm",
-              "systemVersion": "02-Mar-2026",
-              "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2677426"
-              ]
-            }
-          },
-          {
-            "relation": "relatedMatch",
-            "coding": {
-              "id": "coding:omop:42609339",
-              "code": "42609339",
-              "name": "tislelizumab",
-              "system": "OMOP",
-              "systemVersion": "v20260227",
-              "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/42609339"
-              ]
-            }
-          }
-        ],
-        "extensions": [
-          {
-            "name": "therapy_strategy",
-            "value": [
-              "PD-1/PD-L1 inhibition"
+              "CD20 inhibition"
             ],
             "description": "Associated therapeutic strategy or mechanism of action of the therapy."
           },
@@ -151,101 +94,44 @@
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C121775",
-          "code": "C121775",
-          "name": "Tislelizumab",
+          "id": "coding:ncit:C1702",
+          "code": "C1702",
+          "name": "Rituximab",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C121775"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1702"
           ]
         }
       },
       {
-        "id": "tx:ncit:C1794",
+        "id": "tx:ncit:C376",
         "conceptType": "Therapy",
-        "name": "Capecitabine",
+        "name": "Cisplatin",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:194000",
-              "code": "194000",
-              "name": "capecitabine",
+              "id": "coding:rxcui:2555",
+              "code": "2555",
+              "name": "cisplatin",
               "system": "RxNorm",
               "systemVersion": "20250602",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=194000"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2555"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:1337620",
-              "code": "1337620",
-              "name": "capecitabine",
+              "id": "coding:omop:1397599",
+              "code": "1397599",
+              "name": "cisplatin",
               "system": "OMOP",
               "systemVersion": "v20250827",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1337620"
-              ]
-            }
-          }
-        ],
-        "extensions": [
-          {
-            "name": "therapy_strategy",
-            "value": [
-              "Thymidylate synthase inhibition"
-            ],
-            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
-          },
-          {
-            "name": "therapy_type",
-            "value": "Chemotherapy",
-            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
-          }
-        ],
-        "primaryCoding": {
-          "id": "coding:ncit:C1794",
-          "code": "C1794",
-          "name": "Capecitabine",
-          "system": "https://evsexplore.semantics.cancer.gov",
-          "systemVersion": "26.08e",
-          "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1794"
-          ]
-        }
-      },
-      {
-        "id": "tx:ncit:C1181",
-        "conceptType": "Therapy",
-        "name": "Oxaliplatin",
-        "mappings": [
-          {
-            "relation": "relatedMatch",
-            "coding": {
-              "id": "coding:rxcui:32592",
-              "code": "32592",
-              "name": "oxaliplatin",
-              "system": "RxNorm",
-              "systemVersion": "20250602",
-              "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=32592"
-              ]
-            }
-          },
-          {
-            "relation": "relatedMatch",
-            "coding": {
-              "id": "coding:omop:1318011",
-              "code": "1318011",
-              "name": "oxaliplatin",
-              "system": "OMOP",
-              "systemVersion": "v20250827",
-              "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1318011"
+                "https://athena.ohdsi.org/search-terms/terms/1397599"
               ]
             }
           }
@@ -265,13 +151,184 @@
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C1181",
-          "code": "C1181",
-          "name": "Oxaliplatin",
+          "id": "coding:ncit:C376",
+          "code": "C376",
+          "name": "Cisplatin",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1181"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C376"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C408",
+        "conceptType": "Therapy",
+        "name": "Cytarabine",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:3041",
+              "code": "3041",
+              "name": "cytarabine",
+              "system": "RxNorm",
+              "systemVersion": "02-Mar-2026",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=3041"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1311078",
+              "code": "1311078",
+              "name": "cytarabine",
+              "system": "OMOP",
+              "systemVersion": "v20260227",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1311078"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "DNA Polymerase inhibition"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C408",
+          "code": "C408",
+          "name": "Cytarabine",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C408"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C491",
+        "conceptType": "Therapy",
+        "name": "Etoposide",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:4179",
+              "code": "4179",
+              "name": "etoposide",
+              "system": "RxNorm",
+              "systemVersion": "02-Mar-2026",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=4179"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1350504",
+              "code": "1350504",
+              "name": "etoposide",
+              "system": "OMOP",
+              "systemVersion": "v20260227",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1350504"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "Topoisomerase inhibition"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C491",
+          "code": "C491",
+          "name": "Etoposide",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C491"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C647",
+        "conceptType": "Therapy",
+        "name": "Methylprednisolone",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:6902",
+              "code": "6902",
+              "name": "methylprednisolone",
+              "system": "RxNorm",
+              "systemVersion": "02-Mar-2026",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=6902"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1506270",
+              "code": "1506270",
+              "name": "methylprednisolone",
+              "system": "OMOP",
+              "systemVersion": "v20260227",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1506270"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "Corticosteroid"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C647",
+          "code": "C647",
+          "name": "Methylprednisolone",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C647"
           ]
         }
       }
@@ -282,12 +339,12 @@
       "name": "biomarkers",
       "value": [
         {
-          "id": "bmkr.criterion:20",
+          "id": "bmkr.criterion:54",
           "present": true,
           "subject": {
-            "id": "bmkr:20",
+            "id": "bmkr:54",
             "type": "CategoricalVariant",
-            "name": "HER2-positive",
+            "name": "CD20 +",
             "constraints": [],
             "extensions": [
               {
@@ -296,7 +353,7 @@
               },
               {
                 "name": "marker",
-                "value": "Human epidermal growth factor receptor 2 (HER2)"
+                "value": "CD20"
               },
               {
                 "name": "unit",

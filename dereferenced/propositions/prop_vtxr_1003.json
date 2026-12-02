@@ -7,20 +7,20 @@
     "description": "Placeholder. Cat-VRS does not yet support sets of categorical variants. See the 'biomarkers' extension for biomarkers associated with this Proposition."
   },
   "conditionQualifier": {
-    "id": "dis:ncit:C9296",
+    "id": "dis:ncit:C3211",
     "conceptType": "Disease",
-    "name": "Adenocarcinoma of the Gastroesophageal Junction",
+    "name": "Non-Hodgkin Lymphoma",
     "mappings": [
       {
         "relation": "exactMatch",
         "coding": {
-          "id": "coding:oncotree:GEJ",
-          "code": "GEJ",
-          "name": "Adenocarcinoma of the Gastroesophageal Junction",
+          "id": "coding:oncotree:NHL",
+          "code": "NHL",
+          "name": "Non-Hodgkin Lymphoma",
           "system": "https://oncotree.mskcc.org",
           "systemVersion": "oncotree_2025_10_03",
           "iris": [
-            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=Adenocarcinoma+of+the+Gastroesophageal+Junction+%28GEJ%29"
+            "https://oncotree.mskcc.org/?version=oncotree_2025_10_03&field=NAME&search=Non-Hodgkin+Lymphoma+%28NHL%29"
           ]
         }
       }
@@ -28,53 +28,53 @@
     "extensions": [
       {
         "name": "solid_tumor",
-        "value": true,
+        "value": false,
         "description": "Boolean value for if this tumor type is categorized as a solid tumor."
       }
     ],
     "primaryCoding": {
-      "id": "coding:ncit:C9296",
-      "code": "C9296",
-      "name": "Gastroesophageal Junction Adenocarcinoma",
+      "id": "coding:ncit:C3211",
+      "code": "C3211",
+      "name": "Non-Hodgkin Lymphoma",
       "system": "https://evsexplore.semantics.cancer.gov",
       "systemVersion": "26.08e",
       "iris": [
-        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C9296"
+        "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C3211"
       ]
     }
   },
   "objectTherapeutic": {
-    "id": "txgrp:227",
+    "id": "txgrp:229",
     "membershipOperator": "AND",
     "therapies": [
       {
-        "id": "tx:ncit:C130010",
+        "id": "tx:ncit:C1702",
         "conceptType": "Therapy",
-        "name": "Zanidatamab",
+        "name": "Rituximab",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:2698198",
-              "code": "2698198",
-              "name": "zanidatamab",
+              "id": "coding:rxcui:121191",
+              "code": "121191",
+              "name": "rituximab",
               "system": "RxNorm",
               "systemVersion": "02-Mar-2026",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2698198"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=121191"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:1464766",
-              "code": "1464766",
-              "name": "zanidatamab",
+              "id": "coding:omop:1314273",
+              "code": "1314273",
+              "name": "rituximab",
               "system": "OMOP",
               "systemVersion": "v20260227",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1464766"
+                "https://athena.ohdsi.org/search-terms/terms/1314273"
               ]
             }
           }
@@ -83,55 +83,55 @@
           {
             "name": "therapy_strategy",
             "value": [
-              "HER2 inhibition"
+              "CD20 inhibition"
             ],
             "description": "Associated therapeutic strategy or mechanism of action of the therapy."
           },
           {
             "name": "therapy_type",
-            "value": "Targeted therapy",
+            "value": "Immunotherapy",
             "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C130010",
-          "code": "C130010",
-          "name": "Zanidatamab",
+          "id": "coding:ncit:C1702",
+          "code": "C1702",
+          "name": "Rituximab",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C130010"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1702"
           ]
         }
       },
       {
-        "id": "tx:ncit:C1794",
+        "id": "tx:ncit:C405",
         "conceptType": "Therapy",
-        "name": "Capecitabine",
+        "name": "Cyclophosphamide",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:194000",
-              "code": "194000",
-              "name": "capecitabine",
+              "id": "coding:rxcui:3002",
+              "code": "3002",
+              "name": "cyclophosphamide",
               "system": "RxNorm",
-              "systemVersion": "20250602",
+              "systemVersion": "02-Mar-2026",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=194000"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=3002"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:1337620",
-              "code": "1337620",
-              "name": "capecitabine",
+              "id": "coding:omop:1310317",
+              "code": "1310317",
+              "name": "cyclophosphamide",
               "system": "OMOP",
-              "systemVersion": "v20250827",
+              "systemVersion": "v20260227",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1337620"
+                "https://athena.ohdsi.org/search-terms/terms/1310317"
               ]
             }
           }
@@ -140,7 +140,7 @@
           {
             "name": "therapy_strategy",
             "value": [
-              "Thymidylate synthase inhibition"
+              "Alkylating chemotherapy"
             ],
             "description": "Associated therapeutic strategy or mechanism of action of the therapy."
           },
@@ -151,44 +151,44 @@
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C1794",
-          "code": "C1794",
-          "name": "Capecitabine",
+          "id": "coding:ncit:C405",
+          "code": "C405",
+          "name": "Cyclophosphamide",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1794"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C405"
           ]
         }
       },
       {
-        "id": "tx:ncit:C1181",
+        "id": "tx:ncit:C66876",
         "conceptType": "Therapy",
-        "name": "Oxaliplatin",
+        "name": "Gemcitabine",
         "mappings": [
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:rxcui:32592",
-              "code": "32592",
-              "name": "oxaliplatin",
+              "id": "coding:rxcui:12574",
+              "code": "12574",
+              "name": "gemcitabine",
               "system": "RxNorm",
-              "systemVersion": "20250602",
+              "systemVersion": "02-Mar-2026",
               "iris": [
-                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=32592"
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=12574"
               ]
             }
           },
           {
             "relation": "relatedMatch",
             "coding": {
-              "id": "coding:omop:1318011",
-              "code": "1318011",
-              "name": "oxaliplatin",
+              "id": "coding:omop:1314924",
+              "code": "1314924",
+              "name": "gemcitabine",
               "system": "OMOP",
-              "systemVersion": "v20250827",
+              "systemVersion": "v20260227",
               "iris": [
-                "https://athena.ohdsi.org/search-terms/terms/1318011"
+                "https://athena.ohdsi.org/search-terms/terms/1314924"
               ]
             }
           }
@@ -197,7 +197,7 @@
           {
             "name": "therapy_strategy",
             "value": [
-              "Platinum-based chemotherapy"
+              "Antimetabolite"
             ],
             "description": "Associated therapeutic strategy or mechanism of action of the therapy."
           },
@@ -208,13 +208,127 @@
           }
         ],
         "primaryCoding": {
-          "id": "coding:ncit:C1181",
-          "code": "C1181",
-          "name": "Oxaliplatin",
+          "id": "coding:ncit:C66876",
+          "code": "C66876",
+          "name": "Gemcitabine",
           "system": "https://evsexplore.semantics.cancer.gov",
           "systemVersion": "26.08e",
           "iris": [
-            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C1181"
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C66876"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C769",
+        "conceptType": "Therapy",
+        "name": "Prednisolone",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:8638",
+              "code": "8638",
+              "name": "prednisolone",
+              "system": "RxNorm",
+              "systemVersion": "20250602",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=8638"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1550557",
+              "code": "1550557",
+              "name": "prednisolone",
+              "system": "OMOP",
+              "systemVersion": "v20250827",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1550557"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "Corticosteroid"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C769",
+          "code": "C769",
+          "name": "Prednisolone",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C769"
+          ]
+        }
+      },
+      {
+        "id": "tx:ncit:C933",
+        "conceptType": "Therapy",
+        "name": "Vincristine",
+        "mappings": [
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:rxcui:11202",
+              "code": "11202",
+              "name": "vincristine",
+              "system": "RxNorm",
+              "systemVersion": "02-Mar-2026",
+              "iris": [
+                "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=11202"
+              ]
+            }
+          },
+          {
+            "relation": "relatedMatch",
+            "coding": {
+              "id": "coding:omop:1308290",
+              "code": "1308290",
+              "name": "vincristine",
+              "system": "OMOP",
+              "systemVersion": "v20260227",
+              "iris": [
+                "https://athena.ohdsi.org/search-terms/terms/1308290"
+              ]
+            }
+          }
+        ],
+        "extensions": [
+          {
+            "name": "therapy_strategy",
+            "value": [
+              "Vinca alkaloid chemotherapy"
+            ],
+            "description": "Associated therapeutic strategy or mechanism of action of the therapy."
+          },
+          {
+            "name": "therapy_type",
+            "value": "Chemotherapy",
+            "description": "Type of cancer treatment from cancer.gov: https://www.cancer.gov/about-cancer/treatment/types"
+          }
+        ],
+        "primaryCoding": {
+          "id": "coding:ncit:C933",
+          "code": "C933",
+          "name": "Vincristine",
+          "system": "https://evsexplore.semantics.cancer.gov",
+          "systemVersion": "26.08e",
+          "iris": [
+            "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncit/C933"
           ]
         }
       }
@@ -225,12 +339,12 @@
       "name": "biomarkers",
       "value": [
         {
-          "id": "bmkr.criterion:20",
+          "id": "bmkr.criterion:54",
           "present": true,
           "subject": {
-            "id": "bmkr:20",
+            "id": "bmkr:54",
             "type": "CategoricalVariant",
-            "name": "HER2-positive",
+            "name": "CD20 +",
             "constraints": [],
             "extensions": [
               {
@@ -239,7 +353,7 @@
               },
               {
                 "name": "marker",
-                "value": "Human epidermal growth factor receptor 2 (HER2)"
+                "value": "CD20"
               },
               {
                 "name": "unit",
