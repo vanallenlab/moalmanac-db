@@ -1,5 +1,3 @@
-# Contributing to the Molecular Oncology Almanac database
-
 Thank you for your interest in contributing to the Molecular Oncology Almanac (moalmanac) knowledge base. Contributions come in two broad forms: **database content** (new or revised records) and **repository development** (schemas, tests, utilities, documentation). Both are made through Pull Requests.
 
 By contributing, you agree that database content you contribute is released under [CC BY 4.0](./LICENSE) and code under [GPL v2](./LICENSE-code), matching the rest of this repository.
@@ -36,8 +34,6 @@ If you are unsure whether a change is wanted, open an Issue first so it can be d
 | `datasources/` | Third-party reference files (for example, OncoTree and NCI Thesaurus) used to build and check records. See [datasources/README.md](./datasources/README.md). |
 | `docs/` | Documentation, including the curation [standard operating procedure](./docs/sop.md). |
 
-The database is being migrated from the legacy schema to a relational schema aligned with [GA4GH VA-Spec](https://github.com/ga4gh/va-spec) and [Cat-VRS](https://github.com/ga4gh/cat-vrs). New work should target the relational schema in `referenced/`.
-
 ## Setting up
 
 1. [Fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) this repository.
@@ -57,10 +53,10 @@ The database is being migrated from the legacy schema to a relational schema ali
 
 ## Making a change
 
-1. Create a branch from `main`. Use a short, descriptive name, for example `2026-10-28-fda-ibrance` or `fix-url-formatting`.
+1. Create a Branch from `main`. Use a short, descriptive name, for example `2026-10-28-fda-ibrance` or `fix-url-formatting`.
 2. Make your changes in small, reviewable commits.
 3. Run the [checks](#checks-before-opening-a-pull-request) locally.
-4. Push your branch and open a pull request against `main`.
+4. Push your branch and open a Pull Request against `main`.
 
 Do not commit directly to `main`.
 
@@ -94,7 +90,7 @@ python -m utils.dereference --clear
 - **Documentation.** Update the README or the relevant sub-directory README whenever behavior, arguments, or conventions change.
 - **Markdown.** Documentation is checked with markdownlint using [.markdownlint.json](./.markdownlint.json).
 
-## Checks before opening a pull request
+## Checks before opening a Pull Request
 
 From the repository root, with the `moalmanac-db` environment active:
 
@@ -106,9 +102,9 @@ pytest tests/
 
 The test suite covers record hygiene (unique IDs, duplicates, URL consistency), formatting, ordering, date validity, foreign-key integrity across tables, spelling and terminology, schema validation, and compliance with VA-Spec, Cat-VRS, and VRS. A pull request should not be merged with failing tests. If a test failure seems to be a false positive or the test itself needs to change, explain why in the pull request.
 
-## Pull requests
+## Pull Requests
 
-Opening a pull request pre-fills the [pull request template](./.github/PULL_REQUEST_TEMPLATE.md). Please complete it:
+Opening a Pull Request pre-fills the [pull request template](./.github/PULL_REQUEST_TEMPLATE.md). Please complete it:
 
 - Start with one to three plain-language sentences saying what the pull request does and why.
 - For content changes, list added, revised, and removed entries, linking each to its record on [moalmanac.org](https://moalmanac.org). These entries are reused for the content changelog.
@@ -116,7 +112,7 @@ Opening a pull request pre-fills the [pull request template](./.github/PULL_REQU
 - Under implementation details, list what changed in the database or repository so a reviewer knows what to look at.
 - Complete the checklist.
 
-Pull requests are reviewed by other members of the curation or development team before merging. Reviewers may ask for changes; please respond on the pull request thread. Keep each pull request focused on one source, one theme, or one fix so it is easy to review.
+Pull Requests are reviewed by other members of the curation or development team before merging. Reviewers may ask for changes. Please respond on the Pull Request thread. Keep each Pull Request focused on one source, one theme, or one fix so it is easy to review.
 
 ## Releases
 
