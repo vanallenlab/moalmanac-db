@@ -1,8 +1,21 @@
 {
   "id": "stmt:fda:retevmo:3:0",
   "type": "Statement",
-  "description": "The U.S. Food and Drug Administration granted accelerated approval to selpercatinib for the treatment of adult and pediatric patients 2 years of age and older with locally advanced or metastatic solid tumors with a RET gene fusion, as detected by an FDA-approved test, that have progressed on or following prior systemic treatment or who have no satisfactory alternative treatment options. The product label states that this indication is approved under accelerated approval based on overall response rate and duration of response and that continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s).",
+  "description": "The U.S. Food and Drug Administration granted accelerated approval to selpercatinib for the treatment of adult and pediatric patients 2 years of age and older with locally advanced or metastatic solid tumors with a RET gene fusion, as detected by an FDA-approved test, that have progressed on or following prior systemic treatment or who have no satisfactory alternative treatment options.",
   "contributions": [
+    {
+      "id": "ctrb:fda:2026-07-14:0",
+      "type": "Contribution",
+      "description": "Indication received traditional approval.",
+      "date": "2026-07-14",
+      "contributor": {
+        "id": "agent:org:fda",
+        "type": "Agent",
+        "agentType": "organization",
+        "name": "Food and Drug Administration",
+        "description": "Regulatory agency that approves drugs for use in the United States."
+      }
+    },
     {
       "id": "ctrb:vanallenlab:2024-10-30:0",
       "type": "Contribution",
@@ -38,9 +51,9 @@
       "name": "Retevmo (selpercatinib) [package insert]. FDA.",
       "title": null,
       "aliases": [],
-      "description": "Eli Lilly and Company. Retevmo (selpercatinib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/213246s011s013lbl.pdf. Revised September 2024. Accessed October 30, 2024.",
+      "description": "Eli Lilly and Company. Retevmo (selpercatinib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213246s017lbl.pdf. Revised July 2026. Accessed December 16, 2026.",
       "urls": [
-        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/213246s011s013lbl.pdf",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213246s017lbl.pdf",
         "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213246"
       ],
       "doi": null,
@@ -79,7 +92,7 @@
         },
         {
           "name": "publication_date",
-          "value": "2024-09-27",
+          "value": "2026-07-14",
           "description": "The publication date for the document."
         },
         {
@@ -357,8 +370,21 @@
       "value": {
         "id": "ind:fda:retevmo:3",
         "type": "Indication",
-        "description": "RETEVMO is a kinase inhibitor indicated for the treatment of adult and pediatric patients 2 years of age and older with locally advanced or metastatic solid tumors with a RET gene fusion, as detected by an FDA-approved test, that have progressed on or following prior systemic treatment or who have no satisfactory alternative treatment options. This indication is approved under accelerated approval based on overall response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s).",
+        "description": "RETEVMO is a kinase inhibitor indicated for the treatment of adult and pediatric patients 2 years of age and older with locally advanced or metastatic solid tumors with a RET gene fusion, as detected by an FDA-approved test, that have progressed on or following prior systemic treatment or who have no satisfactory alternative treatment options.",
         "contributions": [
+          {
+            "id": "ctrb:fda:2026-07-14:0",
+            "type": "Contribution",
+            "description": "Indication received traditional approval.",
+            "date": "2026-07-14",
+            "contributor": {
+              "id": "agent:org:fda",
+              "type": "Agent",
+              "agentType": "organization",
+              "name": "Food and Drug Administration",
+              "description": "Regulatory agency that approves drugs for use in the United States."
+            }
+          },
           {
             "id": "ctrb:vanallenlab:2024-10-30:0",
             "type": "Contribution",
@@ -394,9 +420,9 @@
             "name": "Retevmo (selpercatinib) [package insert]. FDA.",
             "title": null,
             "aliases": [],
-            "description": "Eli Lilly and Company. Retevmo (selpercatinib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/213246s011s013lbl.pdf. Revised September 2024. Accessed October 30, 2024.",
+            "description": "Eli Lilly and Company. Retevmo (selpercatinib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213246s017lbl.pdf. Revised July 2026. Accessed December 16, 2026.",
             "urls": [
-              "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/213246s011s013lbl.pdf",
+              "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213246s017lbl.pdf",
               "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213246"
             ],
             "doi": null,
@@ -435,7 +461,7 @@
               },
               {
                 "name": "publication_date",
-                "value": "2024-09-27",
+                "value": "2026-07-14",
                 "description": "The publication date for the document."
               },
               {
@@ -517,7 +543,7 @@
         "extensions": [
           {
             "name": "status",
-            "value": "Accelerated",
+            "value": "Approved",
             "description": "Current approval status."
           }
         ]
