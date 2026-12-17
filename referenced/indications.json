@@ -13644,7 +13644,7 @@
   {
     "id": "ind:fda:inluriyo:0",
     "type": "Indication",
-    "description": "INLURIYO is an estrogen receptor antagonist indicated for treatment of adults with ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer with disease progression following at least one line of endocrine therapy.",
+    "description": "INLURIYO is an estrogen receptor antagonist indicated as monotherapy, for treatment of adults with ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer, as detected by an FDA-authorized test, with disease progression following at least one line of endocrine therapy.",
     "contributions": [
       "ctrb:vanallenlab:2025-10-02:0",
       "ctrb:fda:2025-09-25:0"
@@ -13654,10 +13654,30 @@
       "doc:fda:inluriyo:2025-09-25"
     ],
     "status": "Approved",
-    "statement_description": "The U.S. Food and Drug Administration (FDA) granted approval to imlunestrant for the treatment of adult patients with ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer with disease progression following at least one line of endocrine therapy.",
+    "statement_description": "The U.S. Food and Drug Administration (FDA) granted approval to imlunestrant for the treatment of adult patients with ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer, as detected by an FDA-authorized test, with disease progression following at least one line of endocrine therapy.",
     "raw_biomarkers": "ER-positive, HER2-negative, ESR1-mutated",
     "raw_cancer_types": "breast cancer",
     "raw_therapeutics": "Inluriyo (imlunestrant)",
+    "requires_biomarker": true,
+    "superseded_by": []
+  },
+  {
+    "id": "ind:fda:inluriyo:1",
+    "type": "Indication",
+    "description": "INLURIYO is an estrogen receptor antagonist indicated in combination with abemaciclib for the treatment of adults with ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer, as detected by an FDA-authorized test, with disease progression following at least one line of endocrine therapy.",
+    "contributions": [
+      "ctrb:vanallenlab:2026-12-16:1",
+      "ctrb:fda:2026-09-18:0"
+    ],
+    "reportedIn": [
+      "doc:fda:inluriyo",
+      "doc:fda:inluriyo:2026-09-18"
+    ],
+    "status": "Approved",
+    "statement_description": "The U.S. Food and Drug Administration granted approval to imlunestrant, an estrogen receptor antagonist, in combination with abemaciclib for the treatment of adults with estrogen receptor (ER)-positive, human epidermal growth factor receptor 2 (HER2)-negative, ESR1-variant advanced or metastatic breast cancer, as detected by an FDA-authorized test, with disease progression following at least one line of endocrine therapy.",
+    "raw_biomarkers": "ER-positive, HER2-negative, ESR1-mutated",
+    "raw_cancer_types": "advanced or metastatic breast cancer",
+    "raw_therapeutics": "Inluriyo (imlunestrant) in combination with abemaciclib",
     "requires_biomarker": true,
     "superseded_by": []
   },
