@@ -2984,6 +2984,7 @@
     "type": "Indication",
     "description": "KEYTRUDA is a programmed death receptor-1 (PD-1)-blocking antibody indicated in combination with fluoropyrimidine- and platinum-containing chemotherapy, for the first-line treatment of adults with locally advanced unresectable or metastatic HER2-negative gastric or gastroesophageal junction (GEJ) adenocarcinoma.",
     "contributions": [
+      "ctrb:fda:2025-05-22:1",
       "ctrb:vanallenlab:2024-10-30:0",
       "ctrb:fda:2023-11-16:1"
     ],
@@ -2991,13 +2992,15 @@
       "doc:fda:keytruda",
       "doc:fda:keytruda:2023-11-16"
     ],
-    "status": "Approved",
+    "status": "Superseded",
     "statement_description": "The U.S. Food and Drug Administration granted approval to pembrolizumab in combination with fluoropyrimidine- and platinum-containing chemotherapy for the first-line treatment of adult patients with locally advanced unresectable or metastatic HER2-negative gastric or gastroesophageal junction (GEJ) adenocarcinoma. This indication is based on KEYNOTE-859 (NCT03675737), a multicenter, randomized, double-blind, placebo-controlled trial where patients received investigator's choice of combination chemotherapy of either cisplatin and 5-fu or oxaliplatin and capecitabine.",
     "raw_biomarkers": "HER2-negative",
-    "raw_cancer_types": "locally advanced unresectable or metastatic ... gastric or gastroesophageal junction (GEJ) adenocarcinoma",
+    "raw_cancer_types": "gastric or gastroesophageal junction (GEJ) adenocarcinoma",
     "raw_therapeutics": "Keytruda (pembrolizumab) in combination with fluoropyrimidine- and platinum-containing chemotherapy",
     "requires_biomarker": true,
-    "superseded_by": []
+    "superseded_by": [
+      "ind:fda:keytruda:22"
+    ]
   },
   {
     "id": "ind:fda:keytruda:8",
@@ -3275,6 +3278,26 @@
     "superseded_by": [
       "ind:fda:keytruda:19"
     ]
+  },
+  {
+    "id": "ind:fda:keytruda:22",
+    "type": "Indication",
+    "description": "KEYTRUDA is a programmed death receptor-1 (PD-1)-blocking antibody indicated, in combination with fluoropyrimidine- and platinum-containing chemotherapy, for the first-line treatment of adults with locally advanced unresectable or metastatic HER2-negative gastric or gastroesophageal junction (GEJ) adenocarcinoma whose tumors express PD-L1 (CPS >= 1) as determined by an FDA-authorized test.",
+    "contributions": [
+      "ctrb:vanallenlab:2026-12-17:7",
+      "ctrb:fda:2025-05-22:0"
+    ],
+    "reportedIn": [
+      "doc:fda:keytruda",
+      "doc:fda:keytruda:2025-05-22"
+    ],
+    "status": "Approved",
+    "statement_description": "The U.S. Food and Drug Administration granted approval to pembrolizumab in combination with fluoropyrimidine- and platinum-containing chemotherapy for the first-line treatment of adult patients with locally advanced unresectable or metastatic HER2-negative gastric or gastroesophageal junction (GEJ) adenocarcinoma whose tumors express PD-L1 (CPS >= 1), as determined by an FDA-authorized test. This indication is based on KEYNOTE-859 (NCT03675737), a multicenter, randomized, double-blind, placebo-controlled trial where patients received investigator's choice of combination chemotherapy of either cisplatin and 5-fu or oxaliplatin and capecitabine.",
+    "raw_biomarkers": "HER2-negative; PD-L1 (CPS >= 1)",
+    "raw_cancer_types": "locally advanced unresectable or metastatic HER2-negative gastric or gastroesophageal junction (GEJ) adenocarcinoma",
+    "raw_therapeutics": "Keytruda (pembrolizumab) in combination with fluoropyrimidine- and platinum-containing chemotherapy",
+    "requires_biomarker": true,
+    "superseded_by": []
   },
   {
     "id": "ind:fda:pemazyre:0",
