@@ -1275,24 +1275,27 @@
     "description": "JEMPERLI is a programmed death receptor-1 (PD-1)-blocking antibody indicated in combination with carboplatin and paclitaxel, followed by JEMPERLI as a single agent for the treatment of adult patients with primary advanced or recurrent endometrial cancer that is mismatch repair deficient (dMMR), as determined by an FDA-approved test, or microstallite instability-high (MSI-H).",
     "contributions": [
       "ctrb:vanallenlab:2024-10-30:0",
+      "ctrb:fda:2024-08-01:1",
       "ctrb:fda:2023-07-31:0"
     ],
     "reportedIn": [
       "doc:fda:jemperli",
       "doc:fda:jemperli:2023-07-31"
     ],
-    "status": "Approved",
+    "status": "Superseded",
     "statement_description": "The U.S. Food and Drug Administration granted approval to dostarlimab in combination with carboplatin and paclitaxel, followed by dostarlimab as a single agent, for the treatment of adult patients with primary advanced or recurrent endometrial cancer that is mismatch repair deficient (dMMR), as determined by an FDA-approved test, or microstallite instability-high (MSI-H).",
     "raw_biomarkers": "mismatch repair deficient (dMMR) or microsatellite instability-high (MSI-H)",
     "raw_cancer_types": "primary advanced or recurrent endometrial cancer",
     "raw_therapeutics": "Jemperli (dostarlimab) in combination with carboplatin and paclitaxel",
     "requires_biomarker": true,
-    "superseded_by": []
+    "superseded_by": [
+      "ind:fda:jemperli:3"
+    ]
   },
   {
     "id": "ind:fda:jemperli:1",
     "type": "Indication",
-    "description": "JEMPERLI is a programmed death receptor-1 (PD-1)-blocking antibody indicated as a single agent for the treatment of adult patients with dMMR recurrent or advanced endometrial cancer, as determined by an FDA-approved test, that has progressed on or following prior treatment with a platinum-containing regimen in any setting and are not candidates for curative surgery or radiation.",
+    "description": "JEMPERLI is a programmed death receptor-1 (PD-1)-blocking antibody indicated as a single agent for the treatment of adult patients with dMMR recurrent or advanced endometrial cancer, as determined by an FDA-authorized test, that has progressed on or following prior treatment with a platinum-containing regimen in any setting and are not candidates for curative surgery or radiation.",
     "contributions": [
       "ctrb:vanallenlab:2024-10-30:0",
       "ctrb:fda:2023-02-09:0"
@@ -1302,7 +1305,7 @@
       "doc:fda:jemperli:2023-02-09"
     ],
     "status": "Approved",
-    "statement_description": "The U.S. Food and Drug Administration granted approval to dostarlimab for the treatment of adult patients with mismatch repair deficient (dMMR) recurrent or advanced endometrial cancer, as determined by an FDA-approved test, that has progressed on or following prior treatment with a platinum-containing regimen in any setting and are not candidates for curative surgery or radiation.",
+    "statement_description": "The U.S. Food and Drug Administration granted approval to dostarlimab for the treatment of adult patients with mismatch repair deficient (dMMR) recurrent or advanced endometrial cancer, as determined by an FDA-authorized test, that has progressed on or following prior treatment with a platinum-containing regimen in any setting and are not candidates for curative surgery or radiation.",
     "raw_biomarkers": "dMMR",
     "raw_cancer_types": "recurrent or advanced endometrial cancer",
     "raw_therapeutics": "Jemperli (dostarlimab)",
@@ -1312,7 +1315,7 @@
   {
     "id": "ind:fda:jemperli:2",
     "type": "Indication",
-    "description": "JEMPERLI is a programmed death receptor-1 (PD-1)-blocking antibody indicated as a single agent for the treatment of adult patients with dMMR recurrent or advanced solid tumors, as determined by an FDA-approved test, that have progressed on or following prior treatment and who have no satisfactory alternative treatment options. This indication is approved under accelerated approval based on tumor response rate and durability of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).",
+    "description": "JEMPERLI is a programmed death receptor-1 (PD-1)-blocking antibody indicated as a single agent for the treatment of adult patients with dMMR recurrent or advanced solid tumors, as determined by an FDA-authorized test, that have progressed on or following prior treatment and who have no satisfactory alternative treatment options. This indication is approved under accelerated approval based on tumor response rate and durability of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).",
     "contributions": [
       "ctrb:vanallenlab:2024-10-30:0",
       "ctrb:fda:2022-04-28:0"
@@ -1322,10 +1325,50 @@
       "doc:fda:jemperli:2022-04-28"
     ],
     "status": "Approved",
-    "statement_description": "The U.S. Food and Drug Administration granted accelerated approval to dostarlimab for the treatment of adult patients with mismatch repair deficient (dMMR) recurrent or advanced solid tumors, as determined by an FDA-Approved test, that have progressed on or following prior treatment and who have no satisfactory alternative treatment options.",
+    "statement_description": "The U.S. Food and Drug Administration granted accelerated approval to dostarlimab for the treatment of adult patients with mismatch repair deficient (dMMR) recurrent or advanced solid tumors, as determined by an FDA-authorized test, that have progressed on or following prior treatment and who have no satisfactory alternative treatment options.",
     "raw_biomarkers": "dMMR",
     "raw_cancer_types": "recurrent or advanced solid tumors",
     "raw_therapeutics": "Jemperli (dostarlimab)",
+    "requires_biomarker": true,
+    "superseded_by": []
+  },
+  {
+    "id": "ind:fda:jemperli:3",
+    "type": "Indication",
+    "description": "JEMPERLI is a programmed death receptor-1 (PD-1)-blocking antibody indicated, in combination with carboplatin and paclitaxel, followed by JEMPERLI as a single agent, for the treatment of adult patients with primary advanced or recurrent endometrial cancer (EC).",
+    "contributions": [
+      "ctrb:vanallenlab:2026-12-17:1",
+      "ctrb:fda:2024-08-01:0"
+    ],
+    "reportedIn": [
+      "doc:fda:jemperli",
+      "doc:fda:jemperli:2024-08-01"
+    ],
+    "status": "Approved",
+    "statement_description": "The U.S. Food and Drug Administration granted approval to dostarlimab, a programmed death receptor-1 (PD-1)-blocking antibody, in combination with carboplatin and paclitaxel, followed by dostarlimab as a single agent, for the treatment of adult patients with primary advanced or recurrent endometrial cancer (EC).",
+    "raw_biomarkers": null,
+    "raw_cancer_types": "primary advanced or recurrent endometrial cancer (EC)",
+    "raw_therapeutics": "Jemperli (dostarlimab) in combination with carboplatin and paclitaxel, followed by Jemperli (dostarlimab) as a single agent",
+    "requires_biomarker": false,
+    "superseded_by": []
+  },
+  {
+    "id": "ind:fda:jemperli:4",
+    "type": "Indication",
+    "description": "JEMPERLI is a programmed death receptor-1 (PD-1)-blocking antibody indicated, as a single agent, for the treatment of adult patients with Stage II/III, locally advanced rectal cancer (LARC) that is microsatellite instability-high (MSI-H) or dMMR, as determined by an FDA-authorized test for solid tumors. This indication is approved under accelerated approval based on sustained clinical complete response for 12 months. The long-term risk of relapse is unknown, with additional follow-up expected. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).",
+    "contributions": [
+      "ctrb:vanallenlab:2026-12-17:2",
+      "ctrb:fda:2026-10-19:0"
+    ],
+    "reportedIn": [
+      "doc:fda:jemperli",
+      "doc:fda:jemperli:2026-10-19"
+    ],
+    "status": "Accelerated",
+    "statement_description": "The U.S. Food and Drug Administration granted accelerated approval to dostarlimab, a programmed death receptor-1 (PD-1)-blocking antibody, as a single agent for the treatment of adult patients with Stage II/III locally advanced rectal cancer (LARC) that is microsatellite instability-high (MSI-H) or mismatch repair deficient (dMMR), as determined by an FDA-authorized test for solid tumors. This indication is approved under accelerated approval based on sustained clinical complete response for 12 months. The long-term risk of relapse is unknown, with additional follow-up expected. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).",
+    "raw_biomarkers": "microsatellite instability-high (MSI-H) or dMMR",
+    "raw_cancer_types": "Stage II/III, locally advanced rectal cancer (LARC)",
+    "raw_therapeutics": "Jemperli (dostarlimab) as a single agent",
     "requires_biomarker": true,
     "superseded_by": []
   },
