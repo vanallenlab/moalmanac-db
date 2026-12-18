@@ -4,6 +4,19 @@
   "description": "The U.S. Food and Drug Administration granted approval to talazoparib in combination with enzalutamide for the treatment of adult patients with HRR gene-mutated metastatic castration-resistant prostate cancer (mCRPC).",
   "contributions": [
     {
+      "id": "ctrb:fda:2026-10-26:0",
+      "type": "Contribution",
+      "description": "Indication has been superseded by another approval from the FDA.",
+      "date": "2026-10-26",
+      "contributor": {
+        "id": "agent:org:fda",
+        "type": "Agent",
+        "agentType": "organization",
+        "name": "Food and Drug Administration",
+        "description": "Regulatory agency that approves drugs for use in the United States."
+      }
+    },
+    {
       "id": "ctrb:vanallenlab:2024-10-30:0",
       "type": "Contribution",
       "description": "Initial curation of this indication into moalmanac-db.",
@@ -38,10 +51,10 @@
       "name": "Talzenna (talazoparib) [package insert]. FDA.",
       "title": null,
       "aliases": [],
-      "description": "Pfizer, Inc. Talzenna (talazoparib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211651s012lbl.pdf. Revised February 2024. Accessed October 30, 2024.",
+      "description": "Pfizer, Inc. Talzenna (talazoparib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217439s004lbl.pdf. Revised October 2026. Accessed December 18, 2026.",
       "urls": [
-        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211651s012lbl.pdf",
-        "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211651"
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217439s004lbl.pdf",
+        "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217439"
       ],
       "doi": null,
       "pmid": null,
@@ -79,12 +92,12 @@
         },
         {
           "name": "publication_date",
-          "value": "2024-02-06",
+          "value": "2026-10-26",
           "description": "The publication date for the document."
         },
         {
           "name": "regulatory_identifier",
-          "value": "NDA211651",
+          "value": "NDA217439",
           "description": "Identifier assigned by the regulatory agency, such as an FDA application number (e.g. NDA208716, BLA125427) or an EMA product number (e.g. EMEA/H/C/006184)."
         },
         {
@@ -507,7 +520,7 @@
   "extensions": [
     {
       "name": "status",
-      "value": "Active",
+      "value": "Superseded",
       "description": "Whether this Statement is Active, Superseded, or Deprecated within moalmanac-db."
     },
     {
@@ -517,6 +530,19 @@
         "type": "Indication",
         "description": "TALZENNA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated in combination with enzalutamide for the treatment of adult patients with HRR gene-mutated metastatic castration-resistant prostate cancer (mCRPC).",
         "contributions": [
+          {
+            "id": "ctrb:fda:2026-10-26:0",
+            "type": "Contribution",
+            "description": "Indication has been superseded by another approval from the FDA.",
+            "date": "2026-10-26",
+            "contributor": {
+              "id": "agent:org:fda",
+              "type": "Agent",
+              "agentType": "organization",
+              "name": "Food and Drug Administration",
+              "description": "Regulatory agency that approves drugs for use in the United States."
+            }
+          },
           {
             "id": "ctrb:vanallenlab:2024-10-30:0",
             "type": "Contribution",
@@ -552,10 +578,10 @@
             "name": "Talzenna (talazoparib) [package insert]. FDA.",
             "title": null,
             "aliases": [],
-            "description": "Pfizer, Inc. Talzenna (talazoparib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211651s012lbl.pdf. Revised February 2024. Accessed October 30, 2024.",
+            "description": "Pfizer, Inc. Talzenna (talazoparib) [package insert]. U.S. Food and Drug Administration website. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217439s004lbl.pdf. Revised October 2026. Accessed December 18, 2026.",
             "urls": [
-              "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211651s012lbl.pdf",
-              "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211651"
+              "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217439s004lbl.pdf",
+              "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217439"
             ],
             "doi": null,
             "pmid": null,
@@ -593,12 +619,12 @@
               },
               {
                 "name": "publication_date",
-                "value": "2024-02-06",
+                "value": "2026-10-26",
                 "description": "The publication date for the document."
               },
               {
                 "name": "regulatory_identifier",
-                "value": "NDA211651",
+                "value": "NDA217439",
                 "description": "Identifier assigned by the regulatory agency, such as an FDA application number (e.g. NDA208716, BLA125427) or an EMA product number (e.g. EMEA/H/C/006184)."
               },
               {
@@ -675,7 +701,7 @@
         "extensions": [
           {
             "name": "status",
-            "value": "Approved",
+            "value": "Superseded",
             "description": "Current approval status."
           }
         ]
