@@ -4121,7 +4121,7 @@
   {
     "id": "ind:fda:talzenna:0",
     "type": "Indication",
-    "description": "TALZENNA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated as a single agent for the treatment of adult patients with deleterious or suspected deleterious germline BRCA-mutated (gBRCAm) HER2-negative locally advanced or metastatic breast cancer. Select patients for therapy based on an FDA-approved companion diagnostic for TALZENNA.",
+    "description": "TALZENNA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated as a single agent for the treatment of adult patients with deleterious or suspected deleterious germline BRCA-mutated (gBRCAm) HER2-negative locally advanced or metastatic breast cancer. Select patients for therapy based on an FDA-authorized companion diagnostic for TALZENNA.",
     "contributions": [
       "ctrb:vanallenlab:2024-10-30:0",
       "ctrb:fda:2018-10-16:0"
@@ -4131,7 +4131,7 @@
       "doc:fda:talzenna:2018-10-16"
     ],
     "status": "Approved",
-    "statement_description": "The U.S. Food and Drug Administration granted approval to talazoparib for the treatment of adult patients with deleterious or suspected deleterious germline BRCA-mutated (gBRCAm) HER2-negative locally advanced or metastatic breast cancer. The product label states to select patients for therapy based on an FDA-approved companion diagnostic for Talazoparib.",
+    "statement_description": "The U.S. Food and Drug Administration granted approval to talazoparib for the treatment of adult patients with deleterious or suspected deleterious germline BRCA-mutated (gBRCAm) HER2-negative locally advanced or metastatic breast cancer. The product label states to select patients for therapy based on an FDA-authorized companion diagnostic for Talazoparib.",
     "raw_biomarkers": "deleterious or suspected deleterious germline BRCA-mutated (gBRCAm), HER2-negative",
     "raw_cancer_types": "locally advanced or metastatic breast cancer",
     "raw_therapeutics": "Talzenna (talazoparib)",
@@ -4143,6 +4143,7 @@
     "type": "Indication",
     "description": "TALZENNA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated in combination with enzalutamide for the treatment of adult patients with HRR gene-mutated metastatic castration-resistant prostate cancer (mCRPC).",
     "contributions": [
+      "ctrb:fda:2026-10-26:0",
       "ctrb:vanallenlab:2024-10-30:0",
       "ctrb:fda:2023-06-20:0"
     ],
@@ -4154,6 +4155,49 @@
     "statement_description": "The U.S. Food and Drug Administration granted approval to talazoparib in combination with enzalutamide for the treatment of adult patients with HRR gene-mutated metastatic castration-resistant prostate cancer (mCRPC).",
     "raw_biomarkers": "HRR gene-mutated",
     "raw_cancer_types": "metastatic castration-resistant prostate cancer",
+    "raw_therapeutics": "Talzenna (talazoparib) in combination with enzalutamide",
+    "requires_biomarker": true,
+    "superseded_by": [
+      "ind:fda:talzenna:2",
+      "ind:fda:talzenna:3"
+    ]
+  },
+  {
+    "id": "ind:fda:talzenna:2",
+    "type": "Indication",
+    "description": "TALZENNA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated in combination with enzalutamide for the treatment of adult patients with metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer with homologous recombination repair (HRR) gene mutations, as detected by an FDA-authorized test.",
+    "contributions": [
+      "ctrb:vanallenlab:2026-12-18:0",
+      "ctrb:fda:2026-10-26:1"
+    ],
+    "reportedIn": [
+      "doc:fda:talzenna",
+      "doc:fda:talzenna:2026-10-26"
+    ],
+    "status": "Approved",
+    "statement_description": "The U.S. Food and Drug Administration granted approval to talazoparib in combination with enzalutamide for the treatment of adult patients with metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer with homologous recombination repair (HRR) gene mutations, as detected by an FDA-authorized test. Talazoparib's product label specifies to select patients for the treatment of HRR gene-mutated mAPMP or mAPMN/S prostate cancer with talazoparib based on the presence of alterations in genes directly or indirectly involved in HRR (ATM, BRCA1, BRCA2, CDK12, CHEK2, FANCA, MLH1, MRE11A, NBN, PALB2, or RAD51C.",
+    "raw_biomarkers": "HRR gene-mutated",
+    "raw_cancer_types": "metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer",
+    "raw_therapeutics": "Talzenna (talazoparib) in combination with enzalutamide",
+    "requires_biomarker": true,
+    "superseded_by": []
+  },
+  {
+    "id": "ind:fda:talzenna:3",
+    "type": "Indication",
+    "description": "TALZENNA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated in combination with enzalutamide for the treatment of adult patients with metastatic androgen pathway modulation-naive or -sensitive (mAPMN/S) prostate cancer with HRR gene mutations, as detected by an FDA-authorized test.",
+    "contributions": [
+      "ctrb:vanallenlab:2026-12-18:0",
+      "ctrb:fda:2026-10-26:1"
+    ],
+    "reportedIn": [
+      "doc:fda:talzenna",
+      "doc:fda:talzenna:2026-10-26"
+    ],
+    "status": "Approved",
+    "statement_description": "The U.S. Food and Drug Administration granted approval to talazoparib in combination with enzalutamide for the treatment of adult patients with metastatic androgen pathway modulation-naive or -sensitive (mAPMN/S) prostate cancer with homologous recombination repair (HRR) gene mutations, as detected by an FDA-authorized test. Talazoparib's product label specifies to select patients for the treatment of HRR gene-mutated mAPMP or mAPMN/S prostate cancer with talazoparib based on the presence of alterations in genes directly or indirectly involved in HRR (ATM, BRCA1, BRCA2, CDK12, CHEK2, FANCA, MLH1, MRE11A, NBN, PALB2, or RAD51C.",
+    "raw_biomarkers": "HRR gene-mutated",
+    "raw_cancer_types": "metastatic androgen pathway modulation-naive or -sensitive (mAPMN/S) prostate cancer",
     "raw_therapeutics": "Talzenna (talazoparib) in combination with enzalutamide",
     "requires_biomarker": true,
     "superseded_by": []
