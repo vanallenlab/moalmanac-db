@@ -6,7 +6,7 @@ Molecular Oncology Almanac (moalmanac) is a curated knowledge base linking molec
 
 ## Environment
 
-Run all Python, pytest, and ruff commands from the repository root in the `moalmanac-db` conda environment (`/Users/brendan/software/miniforge3/envs/moalmanac-db`). Do not create a venv.
+Run all Python, pytest, and ruff commands from the repository root in the `moalmanac-db` conda environment. If it is not active, prefix each command with `conda run -n moalmanac-db`, for example `conda run -n moalmanac-db pytest tests/`. If it does not exist, ask before creating it from `environment.yaml`. Do not create a venv.
 
 ## Where things live
 
