@@ -72,6 +72,21 @@
         ],
         "properties": {
           "id": {
+            "pattern": "^ind:nice:"
+          }
+        }
+      },
+      "then": {
+        "$ref": "#/$defs/NICE Indication"
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
             "pattern": "^ind:hse:"
           }
         }
@@ -88,7 +103,7 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^ind:(fda|ema|hse|hc|hpra):.+$"
+          "pattern": "^ind:(fda|ema|hse|hc|hpra|nice):.+$"
         },
         "type": {
           "const": "Indication"
@@ -437,6 +452,86 @@
           "properties": {
             "id": {
               "pattern": "^ind:hpra:"
+            },
+            "extensions": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "$ref": "extension.schema.json",
+                    "properties": {
+                      "name": {
+                        "const": "status"
+                      },
+                      "value": {
+                        "enum": [
+                          "Approved",
+                          "Accelerated",
+                          "Superseded",
+                          "Withdrawn"
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "$ref": "extension.schema.json",
+                    "properties": {
+                      "name": {
+                        "const": "statement description"
+                      },
+                      "value": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  {
+                    "$ref": "extension.schema.json",
+                    "properties": {
+                      "name": {
+                        "const": "requires biomarker"
+                      },
+                      "value": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                ]
+              },
+              "allOf": [
+                {
+                  "contains": {
+                    "$ref": "extension.schema.json",
+                    "properties": {
+                      "name": {
+                        "const": "status"
+                      },
+                      "value": {
+                        "enum": [
+                          "Approved",
+                          "Accelerated",
+                          "Superseded",
+                          "Withdrawn"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "NICE Indication": {
+      "description": "Indication from the organization `nice`.",
+      "allOf": [
+        {
+          "$ref": "#/$defs/Indication"
+        },
+        {
+          "properties": {
+            "id": {
+              "pattern": "^ind:nice:"
             },
             "extensions": {
               "type": "array",

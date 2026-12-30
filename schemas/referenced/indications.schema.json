@@ -72,6 +72,21 @@
         ],
         "properties": {
           "id": {
+            "pattern": "^ind:nice:"
+          }
+        }
+      },
+      "then": {
+        "$ref": "#/$defs/NICE Indication"
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
             "pattern": "^ind:hse:"
           }
         }
@@ -88,7 +103,7 @@
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^ind:(fda|ema|hse|hc|hpra):.+$"
+          "pattern": "^ind:(fda|ema|hse|hc|hpra|nice):.+$"
         },
         "type": {
           "const": "Indication"
@@ -109,7 +124,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^doc:(fda|ema|hse|hc|hpra):.+$",
+            "pattern": "^doc:(fda|ema|hse|hc|hpra|nice):.+$",
             "description": "Foreign key to `documents.id`."
           }
         },
@@ -144,7 +159,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^ind:(fda|ema|hse|hc|hpra):.+$",
+            "pattern": "^ind:(fda|ema|hse|hc|hpra|nice):.+$",
             "description": "Foreign key to `indications.id`."
           }
         }
@@ -238,6 +253,21 @@
           "properties": {
             "id": {
               "pattern": "^ind:hpra:"
+            }
+          }
+        }
+      ]
+    },
+    "NICE Indication": {
+      "description": "Indication from the organization `nice`.",
+      "allOf": [
+        {
+          "$ref": "#/$defs/Indication"
+        },
+        {
+          "properties": {
+            "id": {
+              "pattern": "^ind:nice:"
             }
           }
         }

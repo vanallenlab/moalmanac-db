@@ -25,6 +25,7 @@
 - `FDA Indication`
 - `HC Indication`
 - `HPRA Indication`
+- `NICE Indication`
 - `HSE Indication`
 
 `biomarkers` — discriminator: `biomarker_type` extension
