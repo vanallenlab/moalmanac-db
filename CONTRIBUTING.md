@@ -68,7 +68,7 @@ Some principles to keep in mind:
 
 - **Every statement is source-centric.** A statement must trace back to a document (an FDA label, guideline, journal article, or other source) through its proposition, indication, or evidence. Record the source's own wording where the schema calls for it, for example regulatory approval text is entered verbatim as an indication.
 - **Records are never deleted.** If a record is no longer current, change its status rather than removing it: `Superseded` when the issuing agency has updated or replaced it, and `Deprecated` when the record was our error.
-- **IDs are stable and unique.** Integer IDs are used for most entities, and string IDs follow existing conventions (for example `doc:{org}.{drug}`, `ind:{org}.{drug}:{n}`, `oncotree:BRCA`); copy the pattern of neighboring records. Take the next unused ID within each file. Never reuse or renumber an existing ID.
+- **IDs are stable and unique.** Every ID is a string that starts with a type prefix (for example `doc:{org}:{drug}`, `ind:{org}:{drug}:{n}`, `coding:oncotree:BRCA`); copy the pattern of neighboring records. Take the next unused ID within each file. Never reuse or renumber an existing ID.
 - **Reuse existing records.** Before adding a gene, disease, therapy, coding, or biomarker, check whether it already exists.
 - **Mappings and codings** link concepts to external vocabularies (HGNC, OncoTree, NCI Thesaurus, RxNorm, and others). Use the terms in [datasources/](./datasources) where possible.
 - **Keep the sort order.** Records within each file are expected to be ordered consistently; the test suite checks this.
@@ -80,7 +80,7 @@ After editing `referenced/`, regenerate the dereferenced outputs and commit them
 python -m utils.dereference --clear
 ```
 
-(Use `python utils/dereference.py --write-concepts --clear` if you also need the per-concept files written to `dereferenced/<entity>/`.)
+This writes one file per record to `dereferenced/<entity>/`. It also copies `statement_description` (as `description`), `reportedIn`, `contributions`, and `status` from each indication onto its statements in `referenced/statements.json`, so edit those fields on the indication.
 
 ## Contributing code, schemas, and documentation
 

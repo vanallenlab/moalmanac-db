@@ -1,10 +1,11 @@
+[tool.ruff]
 line-length = 88
 
-[format]
+[tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
 
-[lint]
+[tool.ruff.lint]
 fixable = ["ALL"]
 ignore = []
 select = [
