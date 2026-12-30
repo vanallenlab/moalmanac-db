@@ -80,7 +80,7 @@ Include this section only if a reviewer or merger needs to act on something, suc
 
 ### Checklist
 
-Copy the checklist from the template. Tick only verified items. After the tests item, add the result in parentheses, for example "(140 passed, 1 skipped, run after the `dereferenced/` files were regenerated.)"
+Copy the checklist from the template. Tick only verified items. After the tests item, add the result on a new line after the checklist, for example "140 unit tests passed, 1 skipped, run after the `dereferenced/` files were regenerated."
 
 ## Style
 
@@ -122,5 +122,5 @@ No repository or schema changes were made. This pull request only updated databa
 - [ ] `referenced/about.json` and `referenced/agents.json` last updated dates were updated.
 - [x] All files changed have been reviewed.
 - [x] All relevant documentation has been updated.
-- [x] All unit tests have passed. (140 passed, 1 skipped, run after the `dereferenced/` files were regenerated.)
+- [x] All unit tests have passed.
 ```
