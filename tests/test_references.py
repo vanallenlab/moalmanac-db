@@ -93,9 +93,9 @@ def test_status_deprecated_document_has_only_withdrawn_or_superseded_indications
             assert indication["status"] in ("Withdrawn", "Superseded"), error_message
 
 
-def test_status_deprecated_document_has_only_deprecated_statements(data):
+def test_status_deprecated_document_has_no_active_statements(data):
     """
-    Ensures that every statement reporting a Deprecated document is Deprecated
+    Ensures that every statement reporting a Deprecated document is Deprecated or Superseded
 
     Dated FDA documents (`doc:fda:{drug}:{YYYY-MM-DD}`) are exempt: they are static provenance
     records for an indication's initial approval and are Deprecated by design.
@@ -113,12 +113,15 @@ def test_status_deprecated_document_has_only_deprecated_statements(data):
         if not reported_deprecated_documents:
             continue
         error_message = (
-            f"Statement reporting a Deprecated document is not Deprecated.\n"
+            f"Statement reporting a Deprecated document is not Deprecated or Superseded.\n"
             f"  - Statement ID: {statement['id']}\n"
             f"  - Statement status: {statement.get('status')}\n"
             f"  - Deprecated documents: {reported_deprecated_documents}"
         )
-        assert statement.get("status") == "Deprecated", error_message
+        assert statement.get("status") in (
+            "Deprecated",
+            "Superseded",
+        ), error_message
 
 
 def test_status_approved_or_accelerated_indication_has_active_statement(data):

@@ -7,7 +7,7 @@
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^stmt:(fda|ema|hse|hc|hpra):.+$"
+      "pattern": "^stmt:(fda|ema|hse|hc|hpra|nice):.+$"
     },
     "type": {
       "const": "Statement"
@@ -27,7 +27,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^doc:(fda|ema|hse|hc|hpra):.+$",
+        "pattern": "^doc:(fda|ema|hse|hc|hpra|nice):.+$",
         "description": "Foreign key to `documents.id`."
       }
     },
@@ -57,7 +57,7 @@
     },
     "indication_id": {
       "type": "string",
-      "pattern": "^ind:(fda|ema|hse|hc|hpra):.+$",
+      "pattern": "^ind:(fda|ema|hse|hc|hpra|nice):.+$",
       "description": "Foreign key to `indications.id`."
     }
   },
